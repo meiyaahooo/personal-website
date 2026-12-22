@@ -230,10 +230,7 @@
     .my-about__kicker,
     .my-exp__card,
     .my-exp__h2,
-    .my-exp__learn-item,
-    .my-exp__list-item,
     .my-exp__p,
-    .my-exp__quote,
     .my-home__col,
     .my-home__job,
     .my-home__lead,
@@ -885,75 +882,6 @@
   line-height: 1.8;
   color: #424245;
 }
-.my-modal {
-  position: fixed;
-  inset: 0;
-  z-index: 200;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 24px;
-  visibility: hidden;
-  opacity: 0;
-  transition:
-    opacity 0.35s ease,
-    visibility 0s linear 0.35s;
-}
-.my-modal:target {
-  visibility: visible;
-  opacity: 1;
-  transition: opacity 0.35s ease;
-}
-.my-modal__backdrop {
-  position: absolute;
-  inset: 0;
-  background: rgba(29, 29, 31, 0.45);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
-}
-.my-modal__box {
-  position: relative;
-  width: min(760px, 100%);
-  max-height: calc(100vh - 48px);
-  max-height: calc(100dvh - 48px);
-  overflow: auto;
-  overscroll-behavior: contain;
-  border-radius: 28px;
-  background: #fff;
-  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.5);
-  translate: 0 24px;
-  scale: 0.97;
-  transition:
-    translate 0.45s cubic-bezier(0.2, 0.7, 0.2, 1),
-    scale 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-.my-modal:target .my-modal__box {
-  translate: 0 0;
-  scale: 1;
-}
-.my-modal__x {
-  position: sticky;
-  top: 14px;
-  float: right;
-  margin: 14px 14px -54px 0;
-  z-index: 2;
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.85);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
-  color: #1d1d1f;
-  font-size: 24px;
-  line-height: 1;
-  text-decoration: none;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
-}
-.my-modal__x:hover {
-  background: #1d1d1f;
-}
 .my-home__job,
 .my-home__job-body {
   display: flex;
@@ -967,78 +895,6 @@
 }
 .my-home__job-list {
   margin: 0 0 20px;
-}
-.my-modal__body {
-  padding: 32px 40px 40px;
-}
-.my-modal__meta {
-  margin: 0 0 8px;
-  font-size: 13px;
-  color: #6e6e73;
-}
-.my-modal__title {
-  margin: 0 0 4px;
-  font-size: clamp(22px, 3vw, 28px);
-  line-height: 1.35;
-  color: #1d1d1f;
-}
-.my-modal__role {
-  margin: 0 0 8px;
-  font-weight: 700;
-  color: #b84a6e;
-}
-.my-modal__h {
-  margin: 28px 0 10px;
-  font-size: 17px;
-  color: #1d1d1f;
-}
-.my-modal__list,
-.my-modal__p {
-  line-height: 1.85;
-  color: #424245;
-}
-.my-modal__p {
-  margin: 0 0 10px;
-  font-size: 16px;
-}
-.my-modal__list {
-  margin: 0;
-  padding-left: 1.2em;
-}
-.my-modal__learn {
-  display: grid;
-  gap: 10px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.my-modal__learn li {
-  padding: 14px 18px;
-  border-radius: 16px;
-  background: #f5f5f7;
-  font-size: 15px;
-  line-height: 1.7;
-  color: #424245;
-}
-.my-modal__learn b {
-  display: block;
-  color: #1d1d1f;
-}
-.my-modal__quote {
-  margin: 20px 0 0;
-  padding: 18px 22px;
-  border-radius: 16px;
-  background: linear-gradient(135deg, #fbe4ec, #f5f5f7);
-  font-size: 17px;
-  font-weight: 700;
-  line-height: 1.7;
-  color: #1d1d1f;
-}
-.my-modal__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin: 32px 0 0;
 }
 @media (max-width: 960px) {
   .my-home__cols {
@@ -1070,25 +926,6 @@
   .my-home__job-body,
   .my-home__proj-body {
     padding: 24px;
-  }
-  .my-modal {
-    padding: 0;
-    align-items: flex-end;
-  }
-  .my-modal__box {
-    max-height: 92vh;
-    max-height: 92dvh;
-    border-radius: 24px 24px 0 0;
-    translate: 0 60px;
-  }
-  .my-modal__body {
-    padding: 24px 22px 32px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .my-modal,
-  .my-modal__box {
-    transition: none;
   }
 }
 html {
@@ -1456,10 +1293,7 @@ html:has(.my-home) {
     .my-about__kicker,
     .my-exp__card,
     .my-exp__h2,
-    .my-exp__learn-item,
-    .my-exp__list-item,
     .my-exp__p,
-    .my-exp__quote,
     .my-home__col,
     .my-home__job,
     .my-home__lead,
@@ -1718,9 +1552,6 @@ html:has(.my-home) {
   .my-exp__h2 {
     margin-top: 48px;
     font-size: 22px;
-  }
-  .my-exp__quote {
-    padding: 36px 24px 24px;
   }
   .my-exp__table {
     font-size: 14px;
@@ -2016,10 +1847,7 @@ html:has(.my-home) {
     .my-about__kicker,
     .my-exp__card,
     .my-exp__h2,
-    .my-exp__learn-item,
-    .my-exp__list-item,
     .my-exp__p,
-    .my-exp__quote,
     .my-home__col,
     .my-home__job,
     .my-home__lead,
@@ -2293,16 +2121,11 @@ html:has(.my-home) {
   width: 34px;
   height: 34px;
 }
-.my-home__cta:focus-visible .my-home__cta-arrow--x,
-.my-home__cta:hover .my-home__cta-arrow--x {
-  transform: rotate(90deg);
-}
 .my-home__cta:focus-visible .my-home__cta-arrow--down,
 .my-home__cta:hover .my-home__cta-arrow--down {
   transform: translateY(3px);
 }
-.my-exp__lightbox-x,
-.my-modal__x {
+.my-exp__lightbox-x {
   isolation: isolate;
   overflow: hidden;
   transition:
@@ -2310,8 +2133,7 @@ html:has(.my-home) {
     transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
     box-shadow 0.35s;
 }
-.my-exp__lightbox-x::before,
-.my-modal__x::before {
+.my-exp__lightbox-x::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -2322,19 +2144,16 @@ html:has(.my-home) {
   transform-origin: left center;
   transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
-.my-exp__lightbox-x:hover,
-.my-modal__x:hover {
+.my-exp__lightbox-x:hover {
   background: #fff;
   color: #fff;
   transform: translateY(-2px) rotate(90deg);
   box-shadow: 0 12px 24px -12px rgba(184, 74, 110, 0.75);
 }
-.my-exp__lightbox-x:hover::before,
-.my-modal__x:hover::before {
+.my-exp__lightbox-x:hover::before {
   transform: scaleX(1);
 }
-.my-exp__lightbox-x:active,
-.my-modal__x:active {
+.my-exp__lightbox-x:active {
   transform: scale(0.9);
 }
 .my-glass,
@@ -2626,20 +2445,12 @@ html:has(.my-home) {
 }
 .my-page .my-home__col-list li,
 .my-page .my-home__col-sub,
-.my-page .my-home__job-role,
-.my-page .my-modal__learn li {
+.my-page .my-home__job-role {
   font-size: 17px;
 }
 .my-page .my-home__job-list,
 .my-page .my-home__proj-text {
   font-size: 17.5px;
-}
-.my-page .my-modal__list,
-.my-page .my-modal__p {
-  font-size: 18px;
-}
-.my-page .my-modal__meta {
-  font-size: 15px;
 }
 .my-page .my-exp__p {
   font-size: 20px;
@@ -2647,10 +2458,6 @@ html:has(.my-home) {
 .my-page .my-exp__lead {
   font-size: 23px;
 }
-.my-page .my-exp__list-item {
-  font-size: 18px;
-}
-.my-page .my-exp__learn-text,
 .my-page .my-exp__meta-val,
 .my-page .my-exp__table td {
   font-size: 17px;
@@ -3020,20 +2827,14 @@ html:has(.my-home) {
 .my-exp__h2::before {
   content: "";
   background: var(--ex-pink);
+  width: 22px;
+  height: 22px;
+  border-radius: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-30 -30 60 60'%3E%3Cpath transform='rotate(0)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(72)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(144)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(216)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(288)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Ccircle r='4' fill='%23FFF4C9'/%3E%3C/svg%3E")
+    center/contain no-repeat;
 }
 .my-exp__h2:first-child {
   margin-top: 0;
-}
-.my-exp__list {
-  margin: 0;
-  padding: 0 0 0 1.3em;
-  color: #3e424b;
-}
-.my-exp__list-item {
-  margin-bottom: 6px;
-}
-.my-exp__list-item::marker {
-  color: var(--ex-pink);
 }
 .my-exp__p {
   margin: 0 0 1em;
@@ -3239,13 +3040,6 @@ html:has(.my-home) {
   font-size: 26px;
   margin-top: 64px;
 }
-.my-exp__h2::before {
-  width: 22px;
-  height: 22px;
-  border-radius: 0;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-30 -30 60 60'%3E%3Cpath transform='rotate(0)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(72)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(144)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(216)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(288)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Ccircle r='4' fill='%23FFF4C9'/%3E%3C/svg%3E")
-    center/contain no-repeat;
-}
 .my-exp__lead {
   margin: 0 0 8px;
   font-size: clamp(18px, 1.8vw, 21px);
@@ -3255,67 +3049,6 @@ html:has(.my-home) {
 .my-exp__p {
   font-size: 18px;
   color: #424245;
-}
-.my-exp__quote {
-  position: relative;
-  margin: 36px 0;
-  padding: 40px 36px 36px;
-  border-radius: 28px;
-  background: linear-gradient(135deg, #fff7fa, #f5f5f7);
-  font-size: clamp(20px, 2.2vw, 26px);
-  line-height: 1.6;
-  font-weight: 700;
-}
-.my-exp__quote::before {
-  content: "“";
-  position: absolute;
-  top: 4px;
-  left: 24px;
-  font-size: 72px;
-  line-height: 1;
-  color: #ee9db5;
-  font-family: "Inter", "Noto Sans TC", sans-serif;
-}
-.my-exp__quote-src {
-  display: block;
-  margin-top: 12px;
-  font-size: 14px;
-  font-weight: 400;
-  color: #6e6e73;
-}
-.my-exp__learn {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.my-exp__learn-item {
-  padding: 26px 24px;
-  border-radius: 24px;
-  background: #f5f5f7;
-}
-.my-exp__learn-num {
-  display: block;
-  margin-bottom: 8px;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  color: #b84a6e;
-}
-.my-exp__learn-title {
-  display: block;
-  margin-bottom: 6px;
-  font-size: 18px;
-  font-weight: 700;
-  line-height: 1.5;
-}
-.my-exp__learn-text {
-  display: block;
-  font-size: 15px;
-  line-height: 1.75;
-  color: #6e6e73;
 }
 .my-exp__sub {
   margin: 28px 0 10px;
@@ -3373,9 +3106,6 @@ html:has(.my-home) {
   .my-exp__h2 {
     margin-top: 48px;
     font-size: 22px;
-  }
-  .my-exp__quote {
-    padding: 36px 24px 24px;
   }
   .my-exp__table {
     font-size: 14px;
@@ -3607,18 +3337,18 @@ html[lang="en"] .my-home .my-home__lead {
                 <div class="my-nav__peek">
                   <p class="my-nav__peek-k">PROJECTS</p>
                   <ul class="my-nav__peek-list">
-                    <li><a class="my-nav__peek-link" href="#project-jam">系上公益果醬計畫</a></li>
+                    <li><a class="my-nav__peek-link" href="#card-jam">系上公益果醬計畫</a></li>
                     <li>
-                      <a class="my-nav__peek-link" href="#project-malaysia"
+                      <a class="my-nav__peek-link" href="#card-malaysia"
                         >馬來西亞 USR 跨國 STEAM 營隊</a
                       >
                     </li>
                     <li>
-                      <a class="my-nav__peek-link" href="#project-social-designer"
+                      <a class="my-nav__peek-link" href="#card-social-designer"
                         >2025 Social Designer 青年永續社會設計挑戰賽 入圍複賽</a
                       >
                     </li>
-                    <li><a class="my-nav__peek-link" href="#project-sdgs">SDGs 英文倡議競賽</a></li>
+                    <li><a class="my-nav__peek-link" href="#card-sdgs">SDGs 英文倡議競賽</a></li>
                   </ul>
                 </div>
               </li>
@@ -3976,11 +3706,9 @@ html[lang="en"] .my-home .my-home__lead {
                         style="object-position: center 6%"
                       />
                       <span class="my-exp__card-body">
-                        <span class="my-exp__card-period">2023 – 2025</span>
                         <span class="my-exp__card-title">語言能力證明：TOEIC・Aptis・DELF</span>
                         <span class="my-exp__card-more"
-                          >看心得與證明
-                          <span class="my-exp__card-arrow" aria-hidden="true">→</span></span
+                          >看證明 <span class="my-exp__card-arrow" aria-hidden="true">→</span></span
                         >
                       </span>
                     </a>
@@ -4202,15 +3930,8 @@ html[lang="en"] .my-home .my-home__lead {
                 2025
                 年秋天，我以全學期交換生的身分，到法國格勒諾布爾阿爾卑斯大學教育與培訓科學系就讀。我在法語環境中修課、生活，也參加全法語的運動課程。
               </p>
-              <h2 class="my-exp__h2">我做了什麼</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">修習教育概論、教育心理學</li>
-                <li class="my-exp__list-item">
-                  參加全法語授課的小組擊劍課：穿全套護具對練、擔任裁判
-                </li>
-                <li class="my-exp__list-item">主動向教練請教，與同學互動</li>
-              </ul>
-              <h2 class="my-exp__h2">經歷心得：在全法語環境裡學習</h2>
+
+              <h2 class="my-exp__h2">經歷心得</h2>
               <h3 class="my-exp__sub">全法語的教育心理學課</h3>
               <p class="my-exp__p">
                 在 UGA
@@ -4226,36 +3947,7 @@ html[lang="en"] .my-home .my-home__lead {
               <p class="my-exp__p">
                 這段經驗讓我體會到：在非母語的環境裡，主動開口是融入的第一步。但我也開始想，不是每個人都敢開口。
               </p>
-              <blockquote class="my-exp__quote">
-                在非母語的環境裡，主動開口是融入的第一步。<span class="my-exp__quote-src"
-                  >——自傳</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">我學到的</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">主動開口是融入的第一步</span
-                  ><span class="my-exp__learn-text"
-                    >透過運動與合作，語言障礙比想像中更快被打破。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">理解非母語者的處境</span
-                  ><span class="my-exp__learn-text"
-                    >親身在非母語環境學習，更能同理非母語員工的處境。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">教育心理學的視角</span
-                  ><span class="my-exp__learn-text"
-                    >在 UGA 修習教育心理學，補強我對學習者心理的理解。</span
-                  >
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="france-proof">證明</h2>
 
               <ul class="my-exp__gallery">
@@ -4498,20 +4190,8 @@ html[lang="en"] .my-home .my-home__lead {
                 Group）舉辦的 International Volunteer YOUTH Program
                 2023（IVYP）。不同於大多數國際志工到偏遠地區服務，這個青年計畫集結來自亞洲不同國家的青年，主要是一起學習冥想、整理自己的心。
               </p>
-              <h2 class="my-exp__h2">我做了什麼</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">
-                  2023 年 1 月 1 日元旦抵達泰國，當天早上參與供僧（托缽布施）
-                </li>
-                <li class="my-exp__list-item">
-                  與來自亞洲不同國家的青年一起學習冥想、整理自己的心
-                </li>
-                <li class="my-exp__list-item">
-                  完成計畫並取得結業證書（證書由 iGEN、Global Peace Foundation 泰國與柬埔寨代表、WWF
-                  菲律賓環境教育專員等人共同簽署）
-                </li>
-              </ul>
-              <h2 class="my-exp__h2">經歷心得：先照顧好自己的心</h2>
+
+              <h2 class="my-exp__h2">經歷心得</h2>
               <h3 class="my-exp__sub">元旦的第一個早晨：供僧</h3>
               <p class="my-exp__p">
                 我們在 1 月 1
@@ -4525,36 +4205,7 @@ html[lang="en"] .my-home .my-home__lead {
               <p class="my-exp__p">
                 我們來自不同國家，卻有相同的願景，就是希望透過小小的影響力，讓世界變得更好。
               </p>
-              <blockquote class="my-exp__quote">
-                擁有健康的心態，才能將正向能量傳遞出去。<span class="my-exp__quote-src"
-                  >——IVYP 泰國國際志工心得</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">我學到的</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">先照顧好自己</span
-                  ><span class="my-exp__learn-text"
-                    >健康的心態，是持續幫助別人、傳遞正向能量的前提。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">不同國家，相同願景</span
-                  ><span class="my-exp__learn-text"
-                    >和亞洲各國青年一起，希望用小小的影響力讓世界更好。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">在文化裡學習</span
-                  ><span class="my-exp__learn-text"
-                    >從元旦的供僧到冥想，親身體驗泰國文化中「做功德」的意義。</span
-                  >
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="ivyp-proof">證明</h2>
 
               <ul class="my-exp__gallery">
@@ -4795,19 +4446,8 @@ html[lang="en"] .my-home .my-home__lead {
                 Love）從採集水果、製作、接單到出貨，都由學生自己完成，義賣所得全數捐贈社福基金會。我在團隊服務三年，其中兩年擔任總召，負責五個組別的橫向統籌，並建立
                 SOP 與交接文件。
               </p>
-              <h2 class="my-exp__h2">我做了什麼</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">
-                  統籌製作、訂單、出貨、美宣、總務五個組別的橫向協作
-                </li>
-                <li class="my-exp__list-item">把流程文件化，建立 SOP 與交接文件</li>
-                <li class="my-exp__list-item">
-                  處理預購後才發現需冷藏寄送的突發狀況，48 小時內收尾
-                </li>
-                <li class="my-exp__list-item">帶領團隊反思出貨流程，讓寄送正確率大幅上升</li>
-                <li class="my-exp__list-item">義賣所得全數捐贈社福基金會，總務組負責捐贈透明化</li>
-              </ul>
-              <h2 class="my-exp__h2">經歷心得：奶酥醬的 48 小時</h2>
+
+              <h2 class="my-exp__h2">經歷心得</h2>
               <p class="my-exp__p">
                 最令我印象深刻的一次，是我們試做完奶酥醬、把預購表單發出去之後，才驚覺這款產品需要低溫冷藏寄送。當下團隊有些手忙腳亂。我們必須緊急寫信，逐一詢問訂購人是否願意額外負擔
                 160
@@ -4817,19 +4457,6 @@ html[lang="en"] .my-home .my-home__lead {
               <p class="my-exp__p">
                 這次經驗讓我學會在壓力下快速盤點問題、分工處理，並在期限內收尾。
               </p>
-              <p class="my-exp__p">
-                出貨流程也是我們反覆檢討的地方。剛開始出貨時，常有遺漏或包裝不完善的情況；經過團隊反思，寄送正確率大幅上升。我學會把錯誤當成可以分析的資料，而不是失敗。
-              </p>
-              <p class="my-exp__p">
-                在團隊服務三年，我最在意的是：公益專案在我們交接後，不會因為人走了，制度就斷了。所以擔任總召的兩年，我特別著力於把流程文件化、把
-                SOP
-                留下來，讓這個計畫不會只因為某一屆特別熱血才做出規模，隔年又回到原點。我希望這個模式能一屆一屆延續下去。
-              </p>
-              <blockquote class="my-exp__quote">
-                我希望優化後的模式可以交接給學弟妹。<span class="my-exp__quote-src"
-                  >——果醬計畫心得</span
-                >
-              </blockquote>
               <h2 class="my-exp__h2">五大組別的橫向統籌</h2>
               <table class="my-exp__table">
                 <thead>
@@ -4861,28 +4488,6 @@ html[lang="en"] .my-home .my-home__lead {
                   </tr>
                 </tbody>
               </table>
-              <h2 class="my-exp__h2">我學到的</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">壓力下盤點與分工</span
-                  ><span class="my-exp__learn-text"
-                    >奶酥醬事件讓我練習在 48 小時內釐清問題、分配工作並收尾。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">把錯誤當成資料</span
-                  ><span class="my-exp__learn-text">出貨失誤不是失敗，而是改善流程的依據。</span>
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">讓制度能傳承</span
-                  ><span class="my-exp__learn-text"
-                    >用 SOP 與交接文件，讓計畫不因人員更替而中斷。</span
-                  >
-                </li>
-              </ol>
 
               <nav class="my-exp__pager" aria-label="上一則／下一則">
                 <a class="my-exp__pager-link" href="#p-ivyp"
@@ -5059,72 +4664,10 @@ html[lang="en"] .my-home .my-home__lead {
               </ol>
               <p class="my-exp__kicker">LANGUAGES</p>
               <h1 class="my-exp__title">語言能力證明：TOEIC・Aptis・DELF</h1>
-              <dl class="my-exp__meta">
-                <div class="my-exp__meta-item">
-                  <dt class="my-exp__meta-key">期間</dt>
-                  <dd class="my-exp__meta-val">2023 – 2025</dd>
-                </div>
-                <div class="my-exp__meta-item">
-                  <dt class="my-exp__meta-key">地點／單位</dt>
-                  <dd class="my-exp__meta-val">英語・法語</dd>
-                </div>
-                <div class="my-exp__meta-item">
-                  <dt class="my-exp__meta-key">角色</dt>
-                  <dd class="my-exp__meta-val">語言能力證明</dd>
-                </div>
-                <div class="my-exp__meta-item">
-                  <dt class="my-exp__meta-key">成果／時數</dt>
-                  <dd class="my-exp__meta-val">TOEIC 705｜Aptis B2｜DELF A2</dd>
-                </div>
-              </dl>
             </div>
           </header>
           <div class="my-exp__body">
             <div class="my-exp__wrap">
-              <p class="my-exp__lead">
-                語言是我所有跨文化經驗的基礎。英語讓我能在新加坡實習、參加英語簡報比賽；法語讓我能在格勒諾布爾的課堂與擊劍課中融入。
-              </p>
-              <h2 class="my-exp__h2">我做了什麼</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">
-                  TOEIC 聽讀 705 分（聽力 415、閱讀 290；2025/01/12）
-                </li>
-                <li class="my-exp__list-item">
-                  Aptis 口說 B2（43/50）、寫作 B2（42/50），文法與字彙 37/50（2023/04/27）
-                </li>
-                <li class="my-exp__list-item">
-                  法語 DELF A2 通過（Alliance française de Taiwan 高雄，2024 年 12 月場次）
-                </li>
-              </ul>
-              <h2 class="my-exp__h2">經歷心得：誠實面對還能進步的地方</h2>
-              <p class="my-exp__p">
-                TOEIC 成績單顯示，我的聽力比閱讀強：聽力中「理解短篇對話細節」的答對率達
-                93%，閱讀則還有進步空間。
-              </p>
-              <p class="my-exp__p">
-                我的英文仍有進步空間，我會持續練習，讓英文成為研究與交換時可靠的工具。入學前，我也會先自修管理學、人力資源管理與統計的基礎。
-              </p>
-
-              <h2 class="my-exp__h2">我學到的</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">英語：聽說為強項</span
-                  ><span class="my-exp__learn-text">Aptis 口說與寫作皆達 B2，聽力 415 分。</span>
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">法語：DELF A2</span
-                  ><span class="my-exp__learn-text"
-                    >在交換前取得 DELF A2，到法國後透過擊劍課持續進步。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">持續進修</span
-                  ><span class="my-exp__learn-text">把閱讀英文文獻列為入學前的準備重點。</span>
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="languages-proof">證明</h2>
 
               <ul class="my-exp__gallery">
@@ -5427,13 +4970,8 @@ html[lang="en"] .my-home .my-home__lead {
                 年暑假，我參加暨南大學教育學院「水沙連創新教育行動聯盟：從韌性到永續，既國際也在地」大學社會責任（USR）計畫，擔任「2025
                 馬來西亞海外 STEAM 志工」的活動工作人員，服務 50 小時。
               </p>
-              <h2 class="my-exp__h2">我做了什麼</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">協助辦理程式寫作、光電能源、金屬機器人等主題教學</li>
-                <li class="my-exp__list-item">與夥伴共同負責「馬克機器人競賽體驗」課</li>
-                <li class="my-exp__list-item">帶領 49 名學員合班上課</li>
-              </ul>
-              <h2 class="my-exp__h2">經歷心得：49 個學員、一小時、少了 15 分鐘</h2>
+
+              <h2 class="my-exp__h2">經歷心得</h2>
               <p class="my-exp__p">
                 「馬克機器人競賽體驗」課有 49
                 名學員合班，限時一小時。但光是學員從各教室集合，就已經花掉 15 分鐘以上。
@@ -5445,34 +4983,7 @@ html[lang="en"] .my-home .my-home__lead {
               <p class="my-exp__p">
                 計畫趕不上變化是真的。這堂課讓我確定，教學必須依現場狀況即時調整，而不是照著教案硬走完。
               </p>
-              <blockquote class="my-exp__quote">
-                計畫趕不上變化是真的，教學都要依據現場狀況即時調整。<span class="my-exp__quote-src"
-                  >——自傳〈在現場學會觀察與調整〉</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">我學到的</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">用互動拉回注意力</span
-                  ><span class="my-exp__learn-text"
-                    >時間被壓縮時，先抓住學員注意力，再講重點。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">觀察後即時調整</span
-                  ><span class="my-exp__learn-text"
-                    >看到學員分心，就改變活動形式，而不是照本宣科。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">用收尾帶動參與</span
-                  ><span class="my-exp__learn-text">以分組對決作結，讓全場重新投入。</span>
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="malaysia-proof">證明</h2>
 
               <ul class="my-exp__gallery">
@@ -5712,17 +5223,8 @@ html[lang="en"] .my-home .my-home__lead {
                 2024 年暑假，我在國立海洋生物博物館科學教育組實習兩個月、共 360
                 小時。我的工作是把科學知識轉成一般大眾與老師都能吸收的學習內容。
               </p>
-              <h2 class="my-exp__h2">我做了什麼</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">開發雙語海帶森林教案</li>
-                <li class="my-exp__list-item">籌辦「教師與海洋」工作坊</li>
-                <li class="my-exp__list-item">協辦 2 場營隊</li>
-                <li class="my-exp__list-item">製作 6 則主題社群貼文與短影片</li>
-                <li class="my-exp__list-item">
-                  在實習成果簡報中分享教案試玩、小學生營隊與教師研習營
-                </li>
-              </ul>
-              <h2 class="my-exp__h2">經歷心得：在「正確」與「易懂」之間找平衡</h2>
+
+              <h2 class="my-exp__h2">經歷心得</h2>
               <p class="my-exp__p">
                 製作社群貼文時，我要和夥伴、老師反覆核對複雜的科學資料。內容一定要正確，但如果寫得太艱深，讀者就看不下去。我負責先查核科學內容，再把它轉成大眾易懂的素材。
               </p>
@@ -5732,36 +5234,7 @@ html[lang="en"] .my-home .my-home__lead {
               <p class="my-exp__p">
                 和不同專業的夥伴腦力激盪、跨領域合作，讓我養成對細節的敏銳度，也開始對「組織如何運作、團隊成員如何互動」產生濃厚的專業興趣。
               </p>
-              <blockquote class="my-exp__quote">
-                我從中學會在「正確」與「易懂」之間取得平衡。<span class="my-exp__quote-src"
-                  >——自傳〈在現場學會觀察與調整〉</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">我學到的</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">把專業轉成學習素材</span
-                  ><span class="my-exp__learn-text"
-                    >先確認內容正確，再設計成對象能吸收的形式。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">臨機應變</span
-                  ><span class="my-exp__learn-text"
-                    >營隊現場的突發狀況，讓我練習快速判斷與調整。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">對組織運作的好奇</span
-                  ><span class="my-exp__learn-text"
-                    >跨專業合作讓我開始關心團隊如何互動與分工。</span
-                  >
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="nmmba-proof">證明</h2>
 
               <ul class="my-exp__gallery">
@@ -5992,18 +5465,14 @@ html[lang="en"] .my-home .my-home__lead {
                 月 10 日取得學分學程證書。
               </p>
 
-              <h2 class="my-exp__h2">經歷心得：在生活裡看見 STEAM</h2>
+              <h2 class="my-exp__h2">經歷心得</h2>
               <h3 class="my-exp__sub">「科學、科技、社會與教育」這堂課</h3>
               <p class="my-exp__p">
                 學程中最令我印象深刻的一堂課，是「科學、科技、社會與教育」。這門課讓我發現，STEAM
                 其實和生活、藝術緊密相連。
               </p>
               <p class="my-exp__p">
-                老師從三麗鷗角色精密的黃金比例設計、結合廢棄手機與太陽能的森林防盜伐裝置，談到老鷹紅豆的生態關懷，讓我看見創意、科技與美學如何結合在一起。在櫻花聯盟教育市集體驗機器人與紙火箭，也讓我從「玩中學」感受到科學原理的樂趣。
-              </p>
-              <h3 class="my-exp__sub">台一休閒農場的微水力發電</h3>
-              <p class="my-exp__p">
-                最令我驚豔的，是參訪台一休閒農場的微水力發電系統。這項技術不僅能讓農場自給自足，還能把多餘的電賣出。我想，如果能進一步結合埔里茭白筍田的農作需求，甚至提供民眾充電服務，就能實現科技與農業的雙贏。
+                老師從三麗鷗角色精密的黃金比例設計、結合廢棄手機與太陽能的森林防盜伐裝置，談到老鷹紅豆的生態關懷，讓我看見創意、科技與美學如何結合在一起。
               </p>
 
               <h2 class="my-exp__h2" id="program-proof">證明</h2>
@@ -6242,14 +5711,8 @@ html[lang="en"] .my-home .my-home__lead {
                 大一在靜宜大學寰宇外語教育學士學位學程時，我和同學一起參加全校大一 SDGs
                 英語簡報倡議比賽，以 SDG 16「和平、正義與健全制度」為題，獲得第二名。
               </p>
-              <h2 class="my-exp__h2">我做了什麼</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">比較臺灣新近實施的國民法官制度與國際上類似的制度</li>
-                <li class="my-exp__list-item">分析民眾在接受度上的關鍵挑戰</li>
-                <li class="my-exp__list-item">主導以虛擬 YouTuber（VTuber）推廣的創新倡議策略</li>
-                <li class="my-exp__list-item">全程以英語簡報</li>
-              </ul>
-              <h2 class="my-exp__h2">經歷心得：把法律講到大家聽得懂</h2>
+
+              <h2 class="my-exp__h2">經歷心得</h2>
               <p class="my-exp__p">
                 國民法官制度剛在臺灣實施，背後的法律概念很複雜，一般民眾不容易理解，民眾的接受度也是一大挑戰。
               </p>
@@ -6258,32 +5721,7 @@ html[lang="en"] .my-home .my-home__lead {
                 VTuber 推廣的策略，用年輕族群熟悉的形式降低理解門檻。
               </p>
               <p class="my-exp__p">這次比賽讓我練習用英語把複雜的主題講到聽眾聽得懂。</p>
-              <blockquote class="my-exp__quote">
-                練習用英語把複雜的主題講到聽眾聽得懂。<span class="my-exp__quote-src"
-                  >——自傳〈帶領不同專長的人完成任務〉</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">我學到的</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">先找出落差</span
-                  ><span class="my-exp__learn-text"
-                    >倡議之前，先弄清楚受眾為什麼有資訊落差：許多民眾其實不清楚什麼是國民法官。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">用受眾熟悉的形式</span
-                  ><span class="my-exp__learn-text">VTuber 讓嚴肅的制度變得親近。</span>
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">英語表達</span
-                  ><span class="my-exp__learn-text">在比賽中練習用英語清楚說明複雜議題。</span>
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="sdgs-proof">證明</h2>
 
               <ul class="my-exp__gallery">
@@ -6525,14 +5963,8 @@ html[lang="en"] .my-home .my-home__lead {
                 位馬來人與 1
                 位華人，學生也來自華人、馬來人、印度人及其他不同族裔。我在以英語為主要工作語言的場域，練習專業溝通與教學執行。
               </p>
-              <h2 class="my-exp__h2">我做了什麼</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">放學接送與動線掌控</li>
-                <li class="my-exp__list-item">課程準備，巡視課堂並協助教師進行課堂活動</li>
-                <li class="my-exp__list-item">製作 CCE（品格與公民教育）與美感課程教案</li>
-                <li class="my-exp__list-item">支援社會情緒學習（SEL）活動</li>
-              </ul>
-              <h2 class="my-exp__h2">經歷心得：融入，從點名開始</h2>
+
+              <h2 class="my-exp__h2">經歷心得</h2>
               <p class="my-exp__p">
                 學生們的姓名都很特別。我們放學時需要點名，我得一個一個學會怎麼念。這讓我深刻體悟到：跨文化學習可以從認識一個名字、理解不同的發音，並願意主動記住對方開始。
               </p>
@@ -6544,36 +5976,7 @@ html[lang="en"] .my-home .my-home__lead {
                 參與 CCE
                 課程時，我看到結構化的教學設計如何把學習和學生的生活經驗連結起來。這段經歷讓我更注重以學習者為中心的教學，也在多元文化環境中磨練出專案執行能力與應變力。
               </p>
-              <blockquote class="my-exp__quote">
-                人能在陌生的環境隨遇而安，常是因為有人替他留了位置。<span class="my-exp__quote-src"
-                  >——自傳〈跨文化從學會一個名字開始〉</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">我學到的</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">歸屬感從名字開始</span
-                  ><span class="my-exp__learn-text"
-                    >放學點名讓我體會：念對、記住一個名字，就是接納的第一步。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">主動確認彼此的意思</span
-                  ><span class="my-exp__learn-text"
-                    >「P tree」是小學三年級。多語職場裡，不懂就要主動問清楚。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">學習要連結生活</span
-                  ><span class="my-exp__learn-text"
-                    >結構化的 CCE 課程設計，把價值教育變成學生能體會的經驗。</span
-                  >
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="singapore-proof">證明</h2>
 
               <ul class="my-exp__gallery">
@@ -6842,16 +6245,8 @@ html[lang="en"] .my-home .my-home__lead {
                 2025 年，我參加新北市青年局舉辦的 Social Designer
                 青年永續社會設計挑戰賽。我主動擔任隊長，和三位資訊管理學系研究所的同學組成跨領域團隊，以教育議題完成企劃並參與複賽。
               </p>
-              <h2 class="my-exp__h2">我做了什麼</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">主動擔任隊長，統籌跨領域團隊</li>
-                <li class="my-exp__list-item">
-                  主導設計一款促進青少年自我覺察與韌性的互動式共創桌遊
-                </li>
-                <li class="my-exp__list-item">把地方文化轉化為有意義的學習素材</li>
-                <li class="my-exp__list-item">讓桌遊也能作為輔導諮商時有結構的鷹架工具</li>
-              </ul>
-              <h2 class="my-exp__h2">經歷心得：先把共同目標說清楚</h2>
+
+              <h2 class="my-exp__h2">經歷心得</h2>
               <p class="my-exp__p">團隊成員都來自資訊管理背景，專長和我很不一樣。</p>
               <p class="my-exp__p">
                 我學到，帶領不同專長的人完成任務，要先把共同目標說清楚，再讓每個人在自己的位置上發揮所長。
@@ -6859,34 +6254,7 @@ html[lang="en"] .my-home .my-home__lead {
               <p class="my-exp__p">
                 這份企劃把學習設計和遊戲結合：不是直接告訴青少年該怎麼做，而是讓他們在共同遊戲的過程中，自己看見想法與情緒，慢慢建立韌性。
               </p>
-              <blockquote class="my-exp__quote">
-                先把共同目標說清楚，再讓大家在自己位置上發揮所長。<span class="my-exp__quote-src"
-                  >——自傳〈帶領不同專長的人完成任務〉</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">我學到的</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">目標先行</span
-                  ><span class="my-exp__learn-text"
-                    >跨領域團隊最需要的，是一個大家都說得出口的共同目標。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">讓每個人發揮所長</span
-                  ><span class="my-exp__learn-text"
-                    >隊長的工作是安排位置，而不是自己做完所有事。</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">學習可以是遊戲</span
-                  ><span class="my-exp__learn-text">共創桌遊讓反思變得自然，也更容易持續。</span>
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="social-designer-proof">證明</h2>
 
               <ul class="my-exp__gallery">
@@ -7253,7 +6621,7 @@ html[lang="en"] .my-home .my-home__lead {
               </div>
               <ul class="my-home__projs my-home__track">
                 <li class="my-home__proj" id="card-jam">
-                  <a class="my-home__proj-link" href="#project-jam" aria-haspopup="dialog">
+                  <a class="my-home__proj-link" href="#p-jam">
                     <span class="my-home__proj-body">
                       <span class="my-home__proj-role">總召｜服務 3 年・總召 2 年</span>
                       <span class="my-home__proj-title">系上公益果醬計畫</span>
@@ -7263,14 +6631,14 @@ html[lang="en"] .my-home .my-home__lead {
                         與交接文件，讓計畫一屆一屆延續。</span
                       >
                       <span class="my-home__more my-home__cta"
-                        ><span class="my-home__cta-text">查看動機與反思</span
+                        ><span class="my-home__cta-text">查看心得與證明</span
                         ><span class="my-home__cta-arrow" aria-hidden="true">→</span></span
                       >
                     </span>
                   </a>
                 </li>
                 <li class="my-home__proj" id="card-malaysia">
-                  <a class="my-home__proj-link" href="#project-malaysia" aria-haspopup="dialog">
+                  <a class="my-home__proj-link" href="#p-malaysia">
                     <span class="my-home__proj-body">
                       <span class="my-home__proj-role">設備組暨主教馬克機器人</span>
                       <span class="my-home__proj-title">馬來西亞 USR 跨國 STEAM 營隊</span>
@@ -7278,18 +6646,14 @@ html[lang="en"] .my-home .my-home__lead {
                         >規劃五天跨國機器人實作教案並統籌設備調度，完成跨文化教學落地。</span
                       >
                       <span class="my-home__more my-home__cta"
-                        ><span class="my-home__cta-text">查看動機與反思</span
+                        ><span class="my-home__cta-text">查看心得與證明</span
                         ><span class="my-home__cta-arrow" aria-hidden="true">→</span></span
                       >
                     </span>
                   </a>
                 </li>
                 <li class="my-home__proj" id="card-social-designer">
-                  <a
-                    class="my-home__proj-link"
-                    href="#project-social-designer"
-                    aria-haspopup="dialog"
-                  >
+                  <a class="my-home__proj-link" href="#p-social-designer">
                     <span class="my-home__proj-body">
                       <span class="my-home__proj-role">隊長／專案負責人</span>
                       <span class="my-home__proj-title"
@@ -7299,14 +6663,14 @@ html[lang="en"] .my-home .my-home__lead {
                         >帶領跨領域團隊，設計促進青少年自我覺察與韌性的互動式共創桌遊，完成企劃並參與複賽。</span
                       >
                       <span class="my-home__more my-home__cta"
-                        ><span class="my-home__cta-text">查看動機與反思</span
+                        ><span class="my-home__cta-text">查看心得與證明</span
                         ><span class="my-home__cta-arrow" aria-hidden="true">→</span></span
                       >
                     </span>
                   </a>
                 </li>
                 <li class="my-home__proj" id="card-sdgs">
-                  <a class="my-home__proj-link" href="#project-sdgs" aria-haspopup="dialog">
+                  <a class="my-home__proj-link" href="#p-sdgs">
                     <span class="my-home__proj-body">
                       <span class="my-home__proj-role">全校第二名</span>
                       <span class="my-home__proj-title">SDGs 英文倡議競賽</span>
@@ -7315,277 +6679,13 @@ html[lang="en"] .my-home .my-home__lead {
                         推廣的倡議策略，全程英語簡報。</span
                       >
                       <span class="my-home__more my-home__cta"
-                        ><span class="my-home__cta-text">查看動機與反思</span
+                        ><span class="my-home__cta-text">查看心得與證明</span
                         ><span class="my-home__cta-arrow" aria-hidden="true">→</span></span
                       >
                     </span>
                   </a>
                 </li>
               </ul>
-            </div>
-
-            <div
-              class="my-modal"
-              id="project-jam"
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby="project-jam-title"
-            >
-              <a class="my-modal__backdrop" href="#card-jam" aria-label="關閉"></a>
-              <article class="my-modal__box">
-                <a class="my-modal__x" href="#card-jam" aria-label="關閉視窗">×</a>
-                <div class="my-modal__body">
-                  <p class="my-modal__meta">
-                    服務 3 年｜總召任期 2 年｜國立暨南國際大學 國際文教與比較教育學系
-                  </p>
-                  <h3 class="my-modal__title" id="project-jam-title">系上公益果醬計畫</h3>
-                  <p class="my-modal__role">總召｜服務 3 年・總召 2 年</p>
-                  <h4 class="my-modal__h">動機與背景</h4>
-                  <p class="my-modal__p">
-                    系上的公益果醬計畫（Jam for
-                    Love）從採集水果、製作、接單到出貨，都由學生自己完成，義賣所得全數捐贈社福基金會。我在團隊服務三年，其中兩年擔任總召，負責五個組別的橫向統籌，並建立
-                    SOP 與交接文件。
-                  </p>
-                  <h4 class="my-modal__h">我做了什麼</h4>
-                  <ul class="my-modal__list">
-                    <li>統籌製作、訂單、出貨、美宣、總務五個組別的橫向協作</li>
-                    <li>把流程文件化，建立 SOP 與交接文件</li>
-                    <li>處理預購後才發現需冷藏寄送的突發狀況，48 小時內收尾</li>
-                    <li>帶領團隊反思出貨流程，讓寄送正確率大幅上升</li>
-                    <li>義賣所得全數捐贈社福基金會，總務組負責捐贈透明化</li>
-                  </ul>
-                  <h4 class="my-modal__h">反思：奶酥醬的 48 小時</h4>
-                  <p class="my-modal__p">
-                    最令我印象深刻的一次，是我們試做完奶酥醬、把預購表單發出去之後，才驚覺這款產品需要低溫冷藏寄送。當下團隊有些手忙腳亂。我們必須緊急寫信，逐一詢問訂購人是否願意額外負擔
-                    160
-                    元的冷藏運費，否則只能協助取消訂單；同時，還要在後台為每一位確認購買的顧客仔細註記冷藏配送需求，並在
-                    48 小時內解決這件事。
-                  </p>
-                  <p class="my-modal__p">
-                    這次經驗讓我學會在壓力下快速盤點問題、分工處理，並在期限內收尾。
-                  </p>
-                  <p class="my-modal__p">
-                    出貨流程也是我們反覆檢討的地方。剛開始出貨時，常有遺漏或包裝不完善的情況；經過團隊反思，寄送正確率大幅上升。我學會把錯誤當成可以分析的資料，而不是失敗。
-                  </p>
-                  <p class="my-modal__p">
-                    在團隊服務三年，我最在意的是：公益專案在我們交接後，不會因為人走了，制度就斷了。所以擔任總召的兩年，我特別著力於把流程文件化、把
-                    SOP
-                    留下來，讓這個計畫不會只因為某一屆特別熱血才做出規模，隔年又回到原點。我希望這個模式能一屆一屆延續下去。
-                  </p>
-                  <blockquote class="my-modal__quote">
-                    我希望優化後的模式可以交接給學弟妹。
-                  </blockquote>
-                  <h4 class="my-modal__h">我學到的</h4>
-                  <ul class="my-modal__learn">
-                    <li>
-                      <b>壓力下盤點與分工</b>奶酥醬事件讓我練習在 48
-                      小時內釐清問題、分配工作並收尾。
-                    </li>
-                    <li><b>把錯誤當成資料</b>出貨失誤不是失敗，而是改善流程的依據。</li>
-                    <li><b>讓制度能傳承</b>用 SOP 與交接文件，讓計畫不因人員更替而中斷。</li>
-                  </ul>
-                  <p class="my-modal__actions">
-                    <a class="my-home__cta my-home__cta--dark" href="#p-jam"
-                      ><span class="my-home__cta-text">完整經歷與證明</span
-                      ><span class="my-home__cta-arrow" aria-hidden="true">→</span></a
-                    ><a class="my-home__cta" href="#card-jam"
-                      ><span class="my-home__cta-text">關閉</span
-                      ><span class="my-home__cta-arrow my-home__cta-arrow--x" aria-hidden="true"
-                        >×</span
-                      ></a
-                    >
-                  </p>
-                </div>
-              </article>
-            </div>
-            <div
-              class="my-modal"
-              id="project-malaysia"
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby="project-malaysia-title"
-            >
-              <a class="my-modal__backdrop" href="#card-malaysia" aria-label="關閉"></a>
-              <article class="my-modal__box">
-                <a class="my-modal__x" href="#card-malaysia" aria-label="關閉視窗">×</a>
-                <div class="my-modal__body">
-                  <p class="my-modal__meta">
-                    2025/07/06 – 2025/07/11｜馬來西亞柔佛州峇株巴轄 華仁中學
-                  </p>
-                  <h3 class="my-modal__title" id="project-malaysia-title">
-                    馬來西亞 USR 跨國 STEAM 營隊
-                  </h3>
-                  <p class="my-modal__role">設備組暨主教馬克機器人</p>
-                  <h4 class="my-modal__h">動機與背景</h4>
-                  <p class="my-modal__p">
-                    2025
-                    年暑假，我參加暨南大學教育學院「水沙連創新教育行動聯盟：從韌性到永續，既國際也在地」大學社會責任（USR）計畫，擔任「2025
-                    馬來西亞海外 STEAM 志工」的活動工作人員，服務 50 小時。
-                  </p>
-                  <h4 class="my-modal__h">我做了什麼</h4>
-                  <ul class="my-modal__list">
-                    <li>協助辦理程式寫作、光電能源、金屬機器人等主題教學</li>
-                    <li>與夥伴共同負責「馬克機器人競賽體驗」課</li>
-                    <li>帶領 49 名學員合班上課</li>
-                  </ul>
-                  <h4 class="my-modal__h">反思：49 個學員、一小時、少了 15 分鐘</h4>
-                  <p class="my-modal__p">
-                    「馬克機器人競賽體驗」課有 49
-                    名學員合班，限時一小時。但光是學員從各教室集合，就已經花掉 15 分鐘以上。
-                  </p>
-                  <p class="my-modal__p">
-                    我們先用互動式教學把大家的注意力拉回來，簡明講完規則後順利開賽。可是人數太多，還是有學生慢慢分心。於是在最後
-                    10 分鐘，我們讓四個組各派 2 隊進行終極對決，重新帶動全場參與。
-                  </p>
-                  <p class="my-modal__p">
-                    計畫趕不上變化是真的。這堂課讓我確定，教學必須依現場狀況即時調整，而不是照著教案硬走完。
-                  </p>
-                  <blockquote class="my-modal__quote">
-                    計畫趕不上變化是真的，教學都要依據現場狀況即時調整。
-                  </blockquote>
-                  <h4 class="my-modal__h">我學到的</h4>
-                  <ul class="my-modal__learn">
-                    <li><b>用互動拉回注意力</b>時間被壓縮時，先抓住學員注意力，再講重點。</li>
-                    <li><b>觀察後即時調整</b>看到學員分心，就改變活動形式，而不是照本宣科。</li>
-                    <li><b>用收尾帶動參與</b>以分組對決作結，讓全場重新投入。</li>
-                  </ul>
-                  <p class="my-modal__actions">
-                    <a class="my-home__cta my-home__cta--dark" href="#p-malaysia"
-                      ><span class="my-home__cta-text">完整經歷與證明</span
-                      ><span class="my-home__cta-arrow" aria-hidden="true">→</span></a
-                    ><a class="my-home__cta" href="#card-malaysia"
-                      ><span class="my-home__cta-text">關閉</span
-                      ><span class="my-home__cta-arrow my-home__cta-arrow--x" aria-hidden="true"
-                        >×</span
-                      ></a
-                    >
-                  </p>
-                </div>
-              </article>
-            </div>
-            <div
-              class="my-modal"
-              id="project-social-designer"
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby="project-social-designer-title"
-            >
-              <a class="my-modal__backdrop" href="#card-social-designer" aria-label="關閉"></a>
-              <article class="my-modal__box">
-                <a class="my-modal__x" href="#card-social-designer" aria-label="關閉視窗">×</a>
-                <div class="my-modal__body">
-                  <p class="my-modal__meta">
-                    2025（複賽證明日期：2025/07/26）｜新北市青年局 主辦｜大專組・教育議題
-                  </p>
-                  <h3 class="my-modal__title" id="project-social-designer-title">
-                    2025 Social Designer 青年永續社會設計挑戰賽 入圍複賽
-                  </h3>
-                  <p class="my-modal__role">隊長／專案負責人</p>
-                  <h4 class="my-modal__h">動機與背景</h4>
-                  <p class="my-modal__p">
-                    2025 年，我參加新北市青年局舉辦的 Social Designer
-                    青年永續社會設計挑戰賽。我主動擔任隊長，和三位資訊管理學系研究所的同學組成跨領域團隊，以教育議題完成企劃並參與複賽。
-                  </p>
-                  <h4 class="my-modal__h">我做了什麼</h4>
-                  <ul class="my-modal__list">
-                    <li>主動擔任隊長，統籌跨領域團隊</li>
-                    <li>主導設計一款促進青少年自我覺察與韌性的互動式共創桌遊</li>
-                    <li>把地方文化轉化為有意義的學習素材</li>
-                    <li>讓桌遊也能作為輔導諮商時有結構的鷹架工具</li>
-                  </ul>
-                  <h4 class="my-modal__h">反思：先把共同目標說清楚</h4>
-                  <p class="my-modal__p">團隊成員都來自資訊管理背景，專長和我很不一樣。</p>
-                  <p class="my-modal__p">
-                    我學到，帶領不同專長的人完成任務，要先把共同目標說清楚，再讓每個人在自己的位置上發揮所長。
-                  </p>
-                  <p class="my-modal__p">
-                    這份企劃把學習設計和遊戲結合：不是直接告訴青少年該怎麼做，而是讓他們在共同遊戲的過程中，自己看見想法與情緒，慢慢建立韌性。
-                  </p>
-                  <blockquote class="my-modal__quote">
-                    先把共同目標說清楚，再讓大家在自己位置上發揮所長。
-                  </blockquote>
-                  <h4 class="my-modal__h">我學到的</h4>
-                  <ul class="my-modal__learn">
-                    <li><b>目標先行</b>跨領域團隊最需要的，是一個大家都說得出口的共同目標。</li>
-                    <li><b>讓每個人發揮所長</b>隊長的工作是安排位置，而不是自己做完所有事。</li>
-                    <li><b>學習可以是遊戲</b>共創桌遊讓反思變得自然，也更容易持續。</li>
-                  </ul>
-                  <p class="my-modal__actions">
-                    <a class="my-home__cta my-home__cta--dark" href="#p-social-designer"
-                      ><span class="my-home__cta-text">完整經歷與證明</span
-                      ><span class="my-home__cta-arrow" aria-hidden="true">→</span></a
-                    ><a class="my-home__cta" href="#card-social-designer"
-                      ><span class="my-home__cta-text">關閉</span
-                      ><span class="my-home__cta-arrow my-home__cta-arrow--x" aria-hidden="true"
-                        >×</span
-                      ></a
-                    >
-                  </p>
-                </div>
-              </article>
-            </div>
-            <div
-              class="my-modal"
-              id="project-sdgs"
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby="project-sdgs-title"
-            >
-              <a class="my-modal__backdrop" href="#card-sdgs" aria-label="關閉"></a>
-              <article class="my-modal__box">
-                <a class="my-modal__x" href="#card-sdgs" aria-label="關閉視窗">×</a>
-                <div class="my-modal__body">
-                  <p class="my-modal__meta">
-                    2023/05/17（獎狀日期）｜靜宜大學 112 年度全校大一 SDGs 英語簡報倡議比賽
-                  </p>
-                  <h3 class="my-modal__title" id="project-sdgs-title">SDGs 英文倡議競賽</h3>
-                  <p class="my-modal__role">全校第二名</p>
-                  <h4 class="my-modal__h">動機與背景</h4>
-                  <p class="my-modal__p">
-                    大一在靜宜大學寰宇外語教育學士學位學程時，我和同學一起參加全校大一 SDGs
-                    英語簡報倡議比賽，以 SDG 16「和平、正義與健全制度」為題，獲得第二名。
-                  </p>
-                  <h4 class="my-modal__h">我做了什麼</h4>
-                  <ul class="my-modal__list">
-                    <li>比較臺灣新近實施的國民法官制度與國際上類似的制度</li>
-                    <li>分析民眾在接受度上的關鍵挑戰</li>
-                    <li>主導以虛擬 YouTuber（VTuber）推廣的創新倡議策略</li>
-                    <li>全程以英語簡報</li>
-                  </ul>
-                  <h4 class="my-modal__h">反思：把法律講到大家聽得懂</h4>
-                  <p class="my-modal__p">
-                    國民法官制度剛在臺灣實施，背後的法律概念很複雜，一般民眾不容易理解，民眾的接受度也是一大挑戰。
-                  </p>
-                  <p class="my-modal__p">
-                    我們先比較臺灣與他國的制度，找出民眾接受度的關鍵挑戰。為了縮小法律專業與大眾認知之間的落差，我提出用
-                    VTuber 推廣的策略，用年輕族群熟悉的形式降低理解門檻。
-                  </p>
-                  <p class="my-modal__p">這次比賽讓我練習用英語把複雜的主題講到聽眾聽得懂。</p>
-                  <blockquote class="my-modal__quote">
-                    練習用英語把複雜的主題講到聽眾聽得懂。
-                  </blockquote>
-                  <h4 class="my-modal__h">我學到的</h4>
-                  <ul class="my-modal__learn">
-                    <li>
-                      <b>先找出落差</b
-                      >倡議之前，先弄清楚受眾為什麼有資訊落差：許多民眾其實不清楚什麼是國民法官。
-                    </li>
-                    <li><b>用受眾熟悉的形式</b>VTuber 讓嚴肅的制度變得親近。</li>
-                    <li><b>英語表達</b>在比賽中練習用英語清楚說明複雜議題。</li>
-                  </ul>
-                  <p class="my-modal__actions">
-                    <a class="my-home__cta my-home__cta--dark" href="#p-sdgs"
-                      ><span class="my-home__cta-text">完整經歷與證明</span
-                      ><span class="my-home__cta-arrow" aria-hidden="true">→</span></a
-                    ><a class="my-home__cta" href="#card-sdgs"
-                      ><span class="my-home__cta-text">關閉</span
-                      ><span class="my-home__cta-arrow my-home__cta-arrow--x" aria-hidden="true"
-                        >×</span
-                      ></a
-                    >
-                  </p>
-                </div>
-              </article>
             </div>
           </section>
           <section class="my-about__contact" id="contact" aria-labelledby="ma-contact">
@@ -7624,10 +6724,6 @@ document.addEventListener("click", function (e) {
   else if (dir < 0 && t.scrollLeft <= 4)
     t.scrollTo({ left: max, behavior: "smooth" }); /* 第一張 → 跳到最後一張 */
   else t.scrollBy({ left: dir * (li.offsetWidth + 24), behavior: "smooth" });
-});
-document.addEventListener("keydown", function (e) {
-  if (e.key === "Escape" && /^#project-/.test(location.hash))
-    location.hash = "#card-" + location.hash.slice(9);
 });
 
 // 切換語言時，停留在同一個區塊

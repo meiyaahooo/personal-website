@@ -236,10 +236,7 @@
     .my-about__kicker,
     .my-exp__card,
     .my-exp__h2,
-    .my-exp__learn-item,
-    .my-exp__list-item,
     .my-exp__p,
-    .my-exp__quote,
     .my-home__col,
     .my-home__job,
     .my-home__lead,
@@ -891,75 +888,6 @@
   line-height: 1.8;
   color: #424245;
 }
-.my-modal {
-  position: fixed;
-  inset: 0;
-  z-index: 200;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 24px;
-  visibility: hidden;
-  opacity: 0;
-  transition:
-    opacity 0.35s ease,
-    visibility 0s linear 0.35s;
-}
-.my-modal:target {
-  visibility: visible;
-  opacity: 1;
-  transition: opacity 0.35s ease;
-}
-.my-modal__backdrop {
-  position: absolute;
-  inset: 0;
-  background: rgba(29, 29, 31, 0.45);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
-}
-.my-modal__box {
-  position: relative;
-  width: min(760px, 100%);
-  max-height: calc(100vh - 48px);
-  max-height: calc(100dvh - 48px);
-  overflow: auto;
-  overscroll-behavior: contain;
-  border-radius: 28px;
-  background: #fff;
-  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.5);
-  translate: 0 24px;
-  scale: 0.97;
-  transition:
-    translate 0.45s cubic-bezier(0.2, 0.7, 0.2, 1),
-    scale 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-.my-modal:target .my-modal__box {
-  translate: 0 0;
-  scale: 1;
-}
-.my-modal__x {
-  position: sticky;
-  top: 14px;
-  float: right;
-  margin: 14px 14px -54px 0;
-  z-index: 2;
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.85);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
-  color: #1d1d1f;
-  font-size: 24px;
-  line-height: 1;
-  text-decoration: none;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
-}
-.my-modal__x:hover {
-  background: #1d1d1f;
-}
 .my-home__job,
 .my-home__job-body {
   display: flex;
@@ -973,78 +901,6 @@
 }
 .my-home__job-list {
   margin: 0 0 20px;
-}
-.my-modal__body {
-  padding: 32px 40px 40px;
-}
-.my-modal__meta {
-  margin: 0 0 8px;
-  font-size: 13px;
-  color: #6e6e73;
-}
-.my-modal__title {
-  margin: 0 0 4px;
-  font-size: clamp(22px, 3vw, 28px);
-  line-height: 1.35;
-  color: #1d1d1f;
-}
-.my-modal__role {
-  margin: 0 0 8px;
-  font-weight: 700;
-  color: #b84a6e;
-}
-.my-modal__h {
-  margin: 28px 0 10px;
-  font-size: 17px;
-  color: #1d1d1f;
-}
-.my-modal__list,
-.my-modal__p {
-  line-height: 1.85;
-  color: #424245;
-}
-.my-modal__p {
-  margin: 0 0 10px;
-  font-size: 16px;
-}
-.my-modal__list {
-  margin: 0;
-  padding-left: 1.2em;
-}
-.my-modal__learn {
-  display: grid;
-  gap: 10px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.my-modal__learn li {
-  padding: 14px 18px;
-  border-radius: 16px;
-  background: #f5f5f7;
-  font-size: 15px;
-  line-height: 1.7;
-  color: #424245;
-}
-.my-modal__learn b {
-  display: block;
-  color: #1d1d1f;
-}
-.my-modal__quote {
-  margin: 20px 0 0;
-  padding: 18px 22px;
-  border-radius: 16px;
-  background: linear-gradient(135deg, #fbe4ec, #f5f5f7);
-  font-size: 17px;
-  font-weight: 700;
-  line-height: 1.7;
-  color: #1d1d1f;
-}
-.my-modal__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin: 32px 0 0;
 }
 @media (max-width: 960px) {
   .my-home__cols {
@@ -1076,25 +932,6 @@
   .my-home__job-body,
   .my-home__proj-body {
     padding: 24px;
-  }
-  .my-modal {
-    padding: 0;
-    align-items: flex-end;
-  }
-  .my-modal__box {
-    max-height: 92vh;
-    max-height: 92dvh;
-    border-radius: 24px 24px 0 0;
-    translate: 0 60px;
-  }
-  .my-modal__body {
-    padding: 24px 22px 32px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .my-modal,
-  .my-modal__box {
-    transition: none;
   }
 }
 html {
@@ -1462,10 +1299,7 @@ html:has(.my-home) {
     .my-about__kicker,
     .my-exp__card,
     .my-exp__h2,
-    .my-exp__learn-item,
-    .my-exp__list-item,
     .my-exp__p,
-    .my-exp__quote,
     .my-home__col,
     .my-home__job,
     .my-home__lead,
@@ -1724,9 +1558,6 @@ html:has(.my-home) {
   .my-exp__h2 {
     margin-top: 48px;
     font-size: 22px;
-  }
-  .my-exp__quote {
-    padding: 36px 24px 24px;
   }
   .my-exp__table {
     font-size: 14px;
@@ -2022,10 +1853,7 @@ html:has(.my-home) {
     .my-about__kicker,
     .my-exp__card,
     .my-exp__h2,
-    .my-exp__learn-item,
-    .my-exp__list-item,
     .my-exp__p,
-    .my-exp__quote,
     .my-home__col,
     .my-home__job,
     .my-home__lead,
@@ -2299,16 +2127,11 @@ html:has(.my-home) {
   width: 34px;
   height: 34px;
 }
-.my-home__cta:focus-visible .my-home__cta-arrow--x,
-.my-home__cta:hover .my-home__cta-arrow--x {
-  transform: rotate(90deg);
-}
 .my-home__cta:focus-visible .my-home__cta-arrow--down,
 .my-home__cta:hover .my-home__cta-arrow--down {
   transform: translateY(3px);
 }
-.my-exp__lightbox-x,
-.my-modal__x {
+.my-exp__lightbox-x {
   isolation: isolate;
   overflow: hidden;
   transition:
@@ -2316,8 +2139,7 @@ html:has(.my-home) {
     transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
     box-shadow 0.35s;
 }
-.my-exp__lightbox-x::before,
-.my-modal__x::before {
+.my-exp__lightbox-x::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -2328,19 +2150,16 @@ html:has(.my-home) {
   transform-origin: left center;
   transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
-.my-exp__lightbox-x:hover,
-.my-modal__x:hover {
+.my-exp__lightbox-x:hover {
   background: #fff;
   color: #fff;
   transform: translateY(-2px) rotate(90deg);
   box-shadow: 0 12px 24px -12px rgba(184, 74, 110, 0.75);
 }
-.my-exp__lightbox-x:hover::before,
-.my-modal__x:hover::before {
+.my-exp__lightbox-x:hover::before {
   transform: scaleX(1);
 }
-.my-exp__lightbox-x:active,
-.my-modal__x:active {
+.my-exp__lightbox-x:active {
   transform: scale(0.9);
 }
 .my-glass,
@@ -2632,20 +2451,12 @@ html:has(.my-home) {
 }
 .my-page .my-home__col-list li,
 .my-page .my-home__col-sub,
-.my-page .my-home__job-role,
-.my-page .my-modal__learn li {
+.my-page .my-home__job-role {
   font-size: 17px;
 }
 .my-page .my-home__job-list,
 .my-page .my-home__proj-text {
   font-size: 17.5px;
-}
-.my-page .my-modal__list,
-.my-page .my-modal__p {
-  font-size: 18px;
-}
-.my-page .my-modal__meta {
-  font-size: 15px;
 }
 .my-page .my-exp__p {
   font-size: 20px;
@@ -2653,10 +2464,6 @@ html:has(.my-home) {
 .my-page .my-exp__lead {
   font-size: 23px;
 }
-.my-page .my-exp__list-item {
-  font-size: 18px;
-}
-.my-page .my-exp__learn-text,
 .my-page .my-exp__meta-val,
 .my-page .my-exp__table td {
   font-size: 17px;
@@ -3026,20 +2833,14 @@ html:has(.my-home) {
 .my-exp__h2::before {
   content: "";
   background: var(--ex-pink);
+  width: 22px;
+  height: 22px;
+  border-radius: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-30 -30 60 60'%3E%3Cpath transform='rotate(0)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(72)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(144)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(216)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(288)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Ccircle r='4' fill='%23FFF4C9'/%3E%3C/svg%3E")
+    center/contain no-repeat;
 }
 .my-exp__h2:first-child {
   margin-top: 0;
-}
-.my-exp__list {
-  margin: 0;
-  padding: 0 0 0 1.3em;
-  color: #3e424b;
-}
-.my-exp__list-item {
-  margin-bottom: 6px;
-}
-.my-exp__list-item::marker {
-  color: var(--ex-pink);
 }
 .my-exp__p {
   margin: 0 0 1em;
@@ -3245,13 +3046,6 @@ html:has(.my-home) {
   font-size: 26px;
   margin-top: 64px;
 }
-.my-exp__h2::before {
-  width: 22px;
-  height: 22px;
-  border-radius: 0;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-30 -30 60 60'%3E%3Cpath transform='rotate(0)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(72)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(144)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(216)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Cpath transform='rotate(288)' d='M0 0C-9-8-9-20-4-26L0-22 4-26C9-20 9-8 0 0Z' fill='%23E8879F'/%3E%3Ccircle r='4' fill='%23FFF4C9'/%3E%3C/svg%3E")
-    center/contain no-repeat;
-}
 .my-exp__lead {
   margin: 0 0 8px;
   font-size: clamp(18px, 1.8vw, 21px);
@@ -3261,67 +3055,6 @@ html:has(.my-home) {
 .my-exp__p {
   font-size: 18px;
   color: #424245;
-}
-.my-exp__quote {
-  position: relative;
-  margin: 36px 0;
-  padding: 40px 36px 36px;
-  border-radius: 28px;
-  background: linear-gradient(135deg, #fff7fa, #f5f5f7);
-  font-size: clamp(20px, 2.2vw, 26px);
-  line-height: 1.6;
-  font-weight: 700;
-}
-.my-exp__quote::before {
-  content: "“";
-  position: absolute;
-  top: 4px;
-  left: 24px;
-  font-size: 72px;
-  line-height: 1;
-  color: #ee9db5;
-  font-family: "Inter", "Noto Sans TC", sans-serif;
-}
-.my-exp__quote-src {
-  display: block;
-  margin-top: 12px;
-  font-size: 14px;
-  font-weight: 400;
-  color: #6e6e73;
-}
-.my-exp__learn {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.my-exp__learn-item {
-  padding: 26px 24px;
-  border-radius: 24px;
-  background: #f5f5f7;
-}
-.my-exp__learn-num {
-  display: block;
-  margin-bottom: 8px;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  color: #b84a6e;
-}
-.my-exp__learn-title {
-  display: block;
-  margin-bottom: 6px;
-  font-size: 18px;
-  font-weight: 700;
-  line-height: 1.5;
-}
-.my-exp__learn-text {
-  display: block;
-  font-size: 15px;
-  line-height: 1.75;
-  color: #6e6e73;
 }
 .my-exp__sub {
   margin: 28px 0 10px;
@@ -3379,9 +3112,6 @@ html:has(.my-home) {
   .my-exp__h2 {
     margin-top: 48px;
     font-size: 22px;
-  }
-  .my-exp__quote {
-    padding: 36px 24px 24px;
   }
   .my-exp__table {
     font-size: 14px;
@@ -3617,22 +3347,22 @@ html[lang="en"] .my-home .my-home__lead {
                   <p class="my-nav__peek-k">PROJECTS</p>
                   <ul class="my-nav__peek-list">
                     <li>
-                      <a class="my-nav__peek-link" href="#project-jam"
+                      <a class="my-nav__peek-link" href="#card-jam"
                         >Jam for Love: Department Charity Jam Project</a
                       >
                     </li>
                     <li>
-                      <a class="my-nav__peek-link" href="#project-malaysia"
+                      <a class="my-nav__peek-link" href="#card-malaysia"
                         >USR STEAM Camp in Malaysia</a
                       >
                     </li>
                     <li>
-                      <a class="my-nav__peek-link" href="#project-social-designer"
+                      <a class="my-nav__peek-link" href="#card-social-designer"
                         >2025 Social Designer Youth Challenge (Semi-finalist)</a
                       >
                     </li>
                     <li>
-                      <a class="my-nav__peek-link" href="#project-sdgs"
+                      <a class="my-nav__peek-link" href="#card-sdgs"
                         >SDGs English Presentation Contest</a
                       >
                     </li>
@@ -4010,12 +3740,11 @@ html[lang="en"] .my-home .my-home__lead {
                         style="object-position: center 6%"
                       />
                       <span class="my-exp__card-body">
-                        <span class="my-exp__card-period">2023 – 2025</span>
                         <span class="my-exp__card-title"
                           >Language Certificates: TOEIC・Aptis・DELF</span
                         >
                         <span class="my-exp__card-more"
-                          >Read reflections & certificates
+                          >See certificate
                           <span class="my-exp__card-arrow" aria-hidden="true">→</span></span
                         >
                       </span>
@@ -4248,20 +3977,8 @@ html[lang="en"] .my-home .my-home__lead {
                 Education and Training Sciences at Université Grenoble Alpes in France. I took
                 classes and lived in French, and I also joined a sports class taught only in French.
               </p>
-              <h2 class="my-exp__h2">What I Did</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">
-                  Took Introduction to Education and Educational Psychology
-                </li>
-                <li class="my-exp__list-item">
-                  Joined a fencing class taught in French: practised in full protective gear and
-                  took turns as referee
-                </li>
-                <li class="my-exp__list-item">
-                  Asked the coach questions and got to know my classmates
-                </li>
-              </ul>
-              <h2 class="my-exp__h2">Reflection: Learning in a French-Only Environment</h2>
+
+              <h2 class="my-exp__h2">Reflection</h2>
               <h3 class="my-exp__sub">Educational Psychology in French</h3>
               <p class="my-exp__p">
                 When I took Educational Psychology at UGA, I faced two challenges. First, the class
@@ -4288,40 +4005,7 @@ html[lang="en"] .my-home .my-home__lead {
                 speaking up is the first step to fitting in. But it also made me wonder: not
                 everyone feels brave enough to speak up.
               </p>
-              <blockquote class="my-exp__quote">
-                In a new language environment, speaking up is the first step to fitting in.<span
-                  class="my-exp__quote-src"
-                  >— From my autobiography</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">What I Learned</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">Speaking up is the first step</span
-                  ><span class="my-exp__learn-text"
-                    >Through sport and teamwork, the language barrier came down faster than I
-                    expected.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">Understanding non-native speakers</span
-                  ><span class="my-exp__learn-text"
-                    >Studying in a second language helps me understand how non-native employees
-                    feel.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">An educational psychology view</span
-                  ><span class="my-exp__learn-text"
-                    >Studying educational psychology at UGA deepened my understanding of how
-                    learners think and feel.</span
-                  >
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="france-proof">Certificates</h2>
 
               <ul class="my-exp__gallery">
@@ -4572,22 +4256,8 @@ html[lang="en"] .my-home .my-home__lead {
                 program brought together young people from different Asian countries to learn
                 meditation and take care of their own minds.
               </p>
-              <h2 class="my-exp__h2">What I Did</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">
-                  Arrived in Thailand on New Year's Day, 1 January 2023, and joined the morning
-                  alms-giving to monks
-                </li>
-                <li class="my-exp__list-item">
-                  Learned meditation with young people from different Asian countries
-                </li>
-                <li class="my-exp__list-item">
-                  Completed the program and received a certificate (signed by iGEN, representatives
-                  of the Global Peace Foundation in Thailand and Cambodia, and an environmental
-                  education officer from WWF Philippines, among others)
-                </li>
-              </ul>
-              <h2 class="my-exp__h2">Reflection: Take Care of Your Own Mind First</h2>
+
+              <h2 class="my-exp__h2">Reflection</h2>
               <h3 class="my-exp__sub">The First Morning of the Year: Giving Alms</h3>
               <p class="my-exp__p">
                 We arrived in Thailand on New Year's Day. That same morning, we joined the local
@@ -4605,40 +4275,7 @@ html[lang="en"] .my-home .my-home__lead {
                 We came from different countries, but we shared the same hope: to make the world a
                 little better through small actions.
               </p>
-              <blockquote class="my-exp__quote">
-                You need a healthy mind before you can share positive energy.<span
-                  class="my-exp__quote-src"
-                  >— My reflection on IVYP in Thailand</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">What I Learned</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">Look after yourself first</span
-                  ><span class="my-exp__learn-text"
-                    >A healthy mind is what lets you keep helping others and sharing positive
-                    energy.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">Different countries, one vision</span
-                  ><span class="my-exp__learn-text"
-                    >Together with young people from across Asia, we hoped to make the world better
-                    through small actions.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">Learning through culture</span
-                  ><span class="my-exp__learn-text"
-                    >From giving alms on New Year's Day to meditation, I experienced what "making
-                    merit" means in Thai culture.</span
-                  >
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="ivyp-proof">Certificates</h2>
 
               <ul class="my-exp__gallery">
@@ -4888,29 +4525,8 @@ html[lang="en"] .my-home .my-home__lead {
                 years and led the project for two of them. I coordinated five teams and created SOPs
                 and handover documents.
               </p>
-              <h2 class="my-exp__h2">What I Did</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">
-                  Coordinated the work of five teams: production, orders, shipping, design and
-                  promotion, and finance
-                </li>
-                <li class="my-exp__list-item">
-                  Wrote down our processes and created SOPs and handover documents
-                </li>
-                <li class="my-exp__list-item">
-                  Handled an urgent problem: after pre-orders opened, we found that one product
-                  needed cold shipping. We solved it within 48 hours
-                </li>
-                <li class="my-exp__list-item">
-                  Led the team in reviewing our shipping process, which greatly improved shipping
-                  accuracy
-                </li>
-                <li class="my-exp__list-item">
-                  All money raised went to a social welfare foundation, and the finance team kept
-                  the donations transparent
-                </li>
-              </ul>
-              <h2 class="my-exp__h2">Reflection: 48 Hours with the Original Crumble Spread</h2>
+
+              <h2 class="my-exp__h2">Reflection</h2>
               <p class="my-exp__p">
                 The moment I remember most came after we made a test batch of Original Crumble
                 Spread and sent out the pre-order form. Only then did we realize the product had to
@@ -4923,24 +4539,6 @@ html[lang="en"] .my-home .my-home__lead {
                 This taught me how to quickly sort out problems under pressure, share out the work
                 and finish on time.
               </p>
-              <p class="my-exp__p">
-                Shipping was another area we reviewed again and again. At first, items were
-                sometimes missing or badly packed. After the team looked back at what went wrong,
-                shipping accuracy improved a lot. I learned to treat mistakes as information to
-                learn from, not as failures.
-              </p>
-              <p class="my-exp__p">
-                After three years on the team, what I cared about most was making sure the project
-                would not fall apart when we handed it over. So in my two years as leader, I focused
-                on writing down our processes and leaving clear SOPs. I didn't want the project to
-                grow only because one group of students was especially passionate, and then go back
-                to the start the next year. I hope this way of working can be passed down year after
-                year.
-              </p>
-              <blockquote class="my-exp__quote">
-                I hope the improved system can be handed down to the students who come after
-                us.<span class="my-exp__quote-src">— My reflection on Jam for Love</span>
-              </blockquote>
               <h2 class="my-exp__h2">Coordinating Five Teams</h2>
               <table class="my-exp__table">
                 <thead>
@@ -4975,33 +4573,6 @@ html[lang="en"] .my-home .my-home__lead {
                   </tr>
                 </tbody>
               </table>
-              <h2 class="my-exp__h2">What I Learned</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">Staying organized under pressure</span
-                  ><span class="my-exp__learn-text"
-                    >The Original Crumble Spread problem taught me to define the problem, share out
-                    tasks and finish within 48 hours.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">Treating mistakes as information</span
-                  ><span class="my-exp__learn-text"
-                    >Shipping mistakes are not failures. They show us how to improve the
-                    process.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">Building a system that lasts</span
-                  ><span class="my-exp__learn-text"
-                    >SOPs and handover documents keep the project going when team members
-                    change.</span
-                  >
-                </li>
-              </ol>
 
               <nav class="my-exp__pager" aria-label="Previous / Next">
                 <a class="my-exp__pager-link" href="#p-ivyp"
@@ -5180,86 +4751,10 @@ html[lang="en"] .my-home .my-home__lead {
               </ol>
               <p class="my-exp__kicker">LANGUAGES</p>
               <h1 class="my-exp__title">Language Certificates: TOEIC・Aptis・DELF</h1>
-              <dl class="my-exp__meta">
-                <div class="my-exp__meta-item">
-                  <dt class="my-exp__meta-key">Dates</dt>
-                  <dd class="my-exp__meta-val">2023 – 2025</dd>
-                </div>
-                <div class="my-exp__meta-item">
-                  <dt class="my-exp__meta-key">Place / Organization</dt>
-                  <dd class="my-exp__meta-val">English・French</dd>
-                </div>
-                <div class="my-exp__meta-item">
-                  <dt class="my-exp__meta-key">Role</dt>
-                  <dd class="my-exp__meta-val">Language certificates</dd>
-                </div>
-                <div class="my-exp__meta-item">
-                  <dt class="my-exp__meta-key">Result / Hours</dt>
-                  <dd class="my-exp__meta-val">TOEIC 705 | Aptis B2 | DELF A2</dd>
-                </div>
-              </dl>
             </div>
           </header>
           <div class="my-exp__body">
             <div class="my-exp__wrap">
-              <p class="my-exp__lead">
-                Languages are the base of all my cross-cultural experiences. English allowed me to
-                do my internship in Singapore and take part in an English presentation contest.
-                French helped me fit in at my classes and fencing lessons in Grenoble.
-              </p>
-              <h2 class="my-exp__h2">What I Did</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">
-                  TOEIC Listening & Reading: 705 (Listening 415, Reading 290; 2025/01/12)
-                </li>
-                <li class="my-exp__list-item">
-                  Aptis Speaking B2 (43/50), Writing B2 (42/50), Grammar & Vocabulary 37/50
-                  (2023/04/27)
-                </li>
-                <li class="my-exp__list-item">
-                  Passed French DELF A2 (Alliance française de Taiwan, Kaohsiung, December 2024)
-                </li>
-              </ul>
-              <h2 class="my-exp__h2">Reflection: Being Honest About Where I Can Improve</h2>
-              <p class="my-exp__p">
-                My TOEIC score report shows that my listening is stronger than my reading. I got 93%
-                right in "understanding details in short conversations", but there is still room to
-                improve my reading.
-              </p>
-              <p class="my-exp__p">
-                My English can still get better, and I will keep practising so that it becomes a
-                reliable tool for research and study abroad. Before graduate school starts, I will
-                also teach myself the basics of management, human resource management and
-                statistics.
-              </p>
-
-              <h2 class="my-exp__h2">What I Learned</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title"
-                    >English: listening and speaking are my strengths</span
-                  ><span class="my-exp__learn-text"
-                    >B2 in Aptis Speaking and Writing, and 415 in TOEIC Listening.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">French: DELF A2</span
-                  ><span class="my-exp__learn-text"
-                    >I passed DELF A2 before my exchange and kept improving in France through my
-                    fencing class.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">Always learning</span
-                  ><span class="my-exp__learn-text"
-                    >Reading academic papers in English is a key part of my preparation for graduate
-                    school.</span
-                  >
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="languages-proof">Certificates</h2>
 
               <ul class="my-exp__gallery">
@@ -5572,17 +5067,8 @@ html[lang="en"] .my-home .my-home__lead {
                 College of Education at National Chi Nan University. I worked as a staff member for
                 the "2025 Malaysia Overseas STEAM Volunteers" and served 50 hours.
               </p>
-              <h2 class="my-exp__h2">What I Did</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">
-                  Helped run classes on coding, solar energy and metal robots
-                </li>
-                <li class="my-exp__list-item">
-                  Co-taught the "MARC Robot Competition" class with a partner
-                </li>
-                <li class="my-exp__list-item">Taught a combined class of 49 students</li>
-              </ul>
-              <h2 class="my-exp__h2">Reflection: 49 Students, One Hour, 15 Minutes Short</h2>
+
+              <h2 class="my-exp__h2">Reflection</h2>
               <p class="my-exp__p">
                 The "MARC Robot Competition" class had 49 students in one combined group, and we had
                 only one hour. But it took more than 15 minutes just to bring everyone together from
@@ -5599,39 +5085,7 @@ html[lang="en"] .my-home .my-home__lead {
                 Plans really do change. This class showed me that teaching must adapt to what is
                 happening in the room, not just follow the lesson plan step by step.
               </p>
-              <blockquote class="my-exp__quote">
-                Plans change. Good teaching adapts to what happens in the room.<span
-                  class="my-exp__quote-src"
-                  >— From my autobiography, "Learning to Observe and Adapt"</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">What I Learned</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">Use interaction to win back attention</span
-                  ><span class="my-exp__learn-text"
-                    >When time is short, get students' attention first, then explain the key
-                    points.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">Watch and adapt</span
-                  ><span class="my-exp__learn-text"
-                    >When students lose focus, change the activity instead of sticking to the
-                    script.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">End strong</span
-                  ><span class="my-exp__learn-text"
-                    >A final team showdown brought the whole class back into the activity.</span
-                  >
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="malaysia-proof">Certificates</h2>
 
               <ul class="my-exp__gallery">
@@ -5879,18 +5333,8 @@ html[lang="en"] .my-home .my-home__lead {
                 scientific knowledge into learning materials that the public and teachers could
                 easily understand.
               </p>
-              <h2 class="my-exp__h2">What I Did</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">Developed a bilingual lesson plan on kelp forests</li>
-                <li class="my-exp__list-item">Organized the "Teachers and the Ocean" workshop</li>
-                <li class="my-exp__list-item">Helped run 2 camps</li>
-                <li class="my-exp__list-item">Created 6 social media posts and short videos</li>
-                <li class="my-exp__list-item">
-                  Presented my lesson plan trial, the primary school camp and the teacher workshop
-                  in my final internship presentation
-                </li>
-              </ul>
-              <h2 class="my-exp__h2">Reflection: Balancing "Accurate" and "Easy to Understand"</h2>
+
+              <h2 class="my-exp__h2">Reflection</h2>
               <p class="my-exp__p">
                 When making social media posts, I checked complex scientific information again and
                 again with my partners and supervisors. The content had to be accurate, but if it
@@ -5906,40 +5350,7 @@ html[lang="en"] .my-home .my-home__lead {
                 attention to detail. It also made me very interested in how organizations work and
                 how team members work together.
               </p>
-              <blockquote class="my-exp__quote">
-                I learned to find a balance between "accurate" and "easy to understand".<span
-                  class="my-exp__quote-src"
-                  >— From my autobiography, "Learning to Observe and Adapt"</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">What I Learned</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title"
-                    >Turning expert knowledge into learning materials</span
-                  ><span class="my-exp__learn-text"
-                    >Make sure the content is correct first, then present it in a way the audience
-                    can take in.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">Thinking on my feet</span
-                  ><span class="my-exp__learn-text"
-                    >Surprises at the camps taught me to make quick decisions and adjust.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">Curiosity about how organizations work</span
-                  ><span class="my-exp__learn-text"
-                    >Working across fields made me care about how teams interact and share
-                    work.</span
-                  >
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="nmmba-proof">Certificates</h2>
 
               <ul class="my-exp__gallery">
@@ -6175,7 +5586,7 @@ html[lang="en"] .my-home .my-home__lead {
                 and received my Certificate of Completion on 10 July 2025.
               </p>
 
-              <h2 class="my-exp__h2">Reflection: Finding STEAM in Everyday Life</h2>
+              <h2 class="my-exp__h2">Reflection</h2>
               <h3 class="my-exp__sub">The Course "Science, Technology, Society and Education"</h3>
               <p class="my-exp__p">
                 The course I remember most from the program was "Science, Technology, Society and
@@ -6187,16 +5598,7 @@ html[lang="en"] .my-home .my-home__lead {
                 characters, a device that uses old mobile phones and solar power to stop illegal
                 logging in forests, and Eagle Red Beans, a farming project that protects black
                 kites. These examples showed me how creativity, technology and design can work
-                together. At an education fair, I also tried robots and paper rockets, and learned
-                through play how much fun science can be.
-              </p>
-              <h3 class="my-exp__sub">Micro-Hydropower at Taiyi Leisure Farm</h3>
-              <p class="my-exp__p">
-                What impressed me most was our visit to the micro-hydropower system at Taiyi Leisure
-                Farm. It produces enough electricity for the farm and lets the farm sell the extra
-                power. I think it could go even further: if it also supported the water bamboo farms
-                in Puli, or offered charging services to the public, it would be a win-win for
-                technology and farming.
+                together.
               </p>
 
               <h2 class="my-exp__h2" id="program-proof">Certificates</h2>
@@ -6447,18 +5849,8 @@ html[lang="en"] .my-home .my-home__lead {
                 English presentation contest for first-year students. Our topic was SDG 16, "Peace,
                 Justice and Strong Institutions", and we won 2nd place.
               </p>
-              <h2 class="my-exp__h2">What I Did</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">
-                  Compared Taiwan's new Citizen Judge System with similar systems in other countries
-                </li>
-                <li class="my-exp__list-item">Analysed the main challenges to public acceptance</li>
-                <li class="my-exp__list-item">
-                  Led a new idea: using a virtual YouTuber (VTuber) to promote the system
-                </li>
-                <li class="my-exp__list-item">Gave the whole presentation in English</li>
-              </ul>
-              <h2 class="my-exp__h2">Reflection: Making the Law Easy to Understand</h2>
+
+              <h2 class="my-exp__h2">Reflection</h2>
               <p class="my-exp__p">
                 Taiwan had just started its Citizen Judge System. The legal ideas behind it are
                 complex and hard for most people to understand, and getting the public to accept it
@@ -6474,39 +5866,7 @@ html[lang="en"] .my-home .my-home__lead {
                 This contest gave me practice explaining a complex topic in English in a way the
                 audience could understand.
               </p>
-              <blockquote class="my-exp__quote">
-                Practise explaining complex topics in English so that the audience understands.<span
-                  class="my-exp__quote-src"
-                  >— From my autobiography, "Leading People with Different Skills"</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">What I Learned</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">Find the gap first</span
-                  ><span class="my-exp__learn-text"
-                    >Before you promote an idea, find out why people lack information. Many people
-                    did not really know what the Citizen Judge System was.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">Use a format people know</span
-                  ><span class="my-exp__learn-text"
-                    >A VTuber makes a serious system feel friendly.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">Speaking in English</span
-                  ><span class="my-exp__learn-text"
-                    >The contest helped me practise explaining complex issues clearly in
-                    English.</span
-                  >
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="sdgs-proof">Certificates</h2>
 
               <ul class="my-exp__gallery">
@@ -6754,21 +6114,8 @@ html[lang="en"] .my-home .my-home__lead {
                 from Chinese, Malay, Indian and other backgrounds. Working mainly in English, I
                 practised professional communication and teaching.
               </p>
-              <h2 class="my-exp__h2">What I Did</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">Managed student pick-up and movement after school</li>
-                <li class="my-exp__list-item">
-                  Prepared lessons, moved around classrooms and helped teachers run activities
-                </li>
-                <li class="my-exp__list-item">
-                  Wrote lesson plans for CCE (Character and Citizenship Education) and art and
-                  aesthetics classes
-                </li>
-                <li class="my-exp__list-item">
-                  Supported Social and Emotional Learning (SEL) activities
-                </li>
-              </ul>
-              <h2 class="my-exp__h2">Reflection: Fitting In Starts with a Name</h2>
+
+              <h2 class="my-exp__h2">Reflection</h2>
               <p class="my-exp__p">
                 The students all had special names. We took attendance after school, so I had to
                 learn how to say each name one by one. This taught me that cross-cultural learning
@@ -6785,40 +6132,7 @@ html[lang="en"] .my-home .my-home__lead {
                 everyday lives. This experience made me focus more on learner-centred teaching. It
                 also helped me build project skills and flexibility in a multicultural setting.
               </p>
-              <blockquote class="my-exp__quote">
-                When people feel at home in a new place, it is often because someone made room for
-                them.<span class="my-exp__quote-src"
-                  >— From my autobiography, "Cross-Cultural Learning Begins with a Name"</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">What I Learned</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">Belonging starts with a name</span
-                  ><span class="my-exp__learn-text"
-                    >Taking attendance taught me that saying and remembering a name correctly is the
-                    first step to making someone feel welcome.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">Check what people mean</span
-                  ><span class="my-exp__learn-text"
-                    >"P tree" means Primary 3. In a multilingual workplace, if you don't understand,
-                    ask.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">Connect learning to life</span
-                  ><span class="my-exp__learn-text"
-                    >Well-planned CCE lessons turn values education into something students can feel
-                    and experience.</span
-                  >
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="singapore-proof">Certificates</h2>
 
               <ul class="my-exp__gallery">
@@ -7103,23 +6417,8 @@ html[lang="en"] .my-home .my-home__lead {
                 Information Management. We completed a proposal on an education topic and reached
                 the semi-finals.
               </p>
-              <h2 class="my-exp__h2">What I Did</h2>
-              <ul class="my-exp__list">
-                <li class="my-exp__list-item">
-                  Volunteered as team leader and coordinated a cross-disciplinary team
-                </li>
-                <li class="my-exp__list-item">
-                  Led the design of an interactive, co-creative board game that helps teenagers
-                  build self-awareness and resilience
-                </li>
-                <li class="my-exp__list-item">
-                  Turned local culture into meaningful learning materials
-                </li>
-                <li class="my-exp__list-item">
-                  Designed the game so counsellors can also use it as a structured support tool
-                </li>
-              </ul>
-              <h2 class="my-exp__h2">Reflection: Make the Shared Goal Clear First</h2>
+
+              <h2 class="my-exp__h2">Reflection</h2>
               <p class="my-exp__p">
                 My teammates all had a background in information management, so their skills were
                 very different from mine.
@@ -7133,40 +6432,7 @@ html[lang="en"] .my-home .my-home__lead {
                 to do, the game lets them notice their own thoughts and feelings as they play
                 together, and slowly build resilience.
               </p>
-              <blockquote class="my-exp__quote">
-                Make the shared goal clear first, then let everyone use their strengths in their own
-                role.<span class="my-exp__quote-src"
-                  >— From my autobiography, "Leading People with Different Skills"</span
-                >
-              </blockquote>
 
-              <h2 class="my-exp__h2">What I Learned</h2>
-              <ol class="my-exp__learn">
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">01</span
-                  ><span class="my-exp__learn-title">Goal first</span
-                  ><span class="my-exp__learn-text"
-                    >What a cross-disciplinary team needs most is a shared goal that everyone can
-                    explain.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">02</span
-                  ><span class="my-exp__learn-title">Let everyone use their strengths</span
-                  ><span class="my-exp__learn-text"
-                    >A leader's job is to give everyone the right role, not to do everything
-                    alone.</span
-                  >
-                </li>
-                <li class="my-exp__learn-item">
-                  <span class="my-exp__learn-num">03</span
-                  ><span class="my-exp__learn-title">Learning can be play</span
-                  ><span class="my-exp__learn-text"
-                    >A co-created board game makes reflection feel natural and easier to keep
-                    up.</span
-                  >
-                </li>
-              </ol>
               <h2 class="my-exp__h2" id="social-designer-proof">Certificates</h2>
 
               <ul class="my-exp__gallery">
@@ -7548,7 +6814,7 @@ html[lang="en"] .my-home .my-home__lead {
               </div>
               <ul class="my-home__projs my-home__track">
                 <li class="my-home__proj" id="card-jam">
-                  <a class="my-home__proj-link" href="#project-jam" aria-haspopup="dialog">
+                  <a class="my-home__proj-link" href="#p-jam">
                     <span class="my-home__proj-body">
                       <span class="my-home__proj-role"
                         >Project Lead | 3 years on the team・2 years as leader</span
@@ -7562,14 +6828,14 @@ html[lang="en"] .my-home .my-home__lead {
                         and handover documents so the project can continue year after year.</span
                       >
                       <span class="my-home__more my-home__cta"
-                        ><span class="my-home__cta-text">Motivation & reflections</span
+                        ><span class="my-home__cta-text">Reflections & certificates</span
                         ><span class="my-home__cta-arrow" aria-hidden="true">→</span></span
                       >
                     </span>
                   </a>
                 </li>
                 <li class="my-home__proj" id="card-malaysia">
-                  <a class="my-home__proj-link" href="#project-malaysia" aria-haspopup="dialog">
+                  <a class="my-home__proj-link" href="#p-malaysia">
                     <span class="my-home__proj-body">
                       <span class="my-home__proj-role"
                         >Equipment team & lead teacher for MARC robots</span
@@ -7580,18 +6846,14 @@ html[lang="en"] .my-home .my-home__lead {
                         bringing the lessons to students in Malaysia.</span
                       >
                       <span class="my-home__more my-home__cta"
-                        ><span class="my-home__cta-text">Motivation & reflections</span
+                        ><span class="my-home__cta-text">Reflections & certificates</span
                         ><span class="my-home__cta-arrow" aria-hidden="true">→</span></span
                       >
                     </span>
                   </a>
                 </li>
                 <li class="my-home__proj" id="card-social-designer">
-                  <a
-                    class="my-home__proj-link"
-                    href="#project-social-designer"
-                    aria-haspopup="dialog"
-                  >
+                  <a class="my-home__proj-link" href="#p-social-designer">
                     <span class="my-home__proj-body">
                       <span class="my-home__proj-role">Team leader</span>
                       <span class="my-home__proj-title"
@@ -7603,14 +6865,14 @@ html[lang="en"] .my-home .my-home__lead {
                         proposal and reached the semi-finals.</span
                       >
                       <span class="my-home__more my-home__cta"
-                        ><span class="my-home__cta-text">Motivation & reflections</span
+                        ><span class="my-home__cta-text">Reflections & certificates</span
                         ><span class="my-home__cta-arrow" aria-hidden="true">→</span></span
                       >
                     </span>
                   </a>
                 </li>
                 <li class="my-home__proj" id="card-sdgs">
-                  <a class="my-home__proj-link" href="#project-sdgs" aria-haspopup="dialog">
+                  <a class="my-home__proj-link" href="#p-sdgs">
                     <span class="my-home__proj-body">
                       <span class="my-home__proj-role">2nd place, university-wide</span>
                       <span class="my-home__proj-title">SDGs English Presentation Contest</span>
@@ -7620,373 +6882,13 @@ html[lang="en"] .my-home .my-home__lead {
                         entirely in English.</span
                       >
                       <span class="my-home__more my-home__cta"
-                        ><span class="my-home__cta-text">Motivation & reflections</span
+                        ><span class="my-home__cta-text">Reflections & certificates</span
                         ><span class="my-home__cta-arrow" aria-hidden="true">→</span></span
                       >
                     </span>
                   </a>
                 </li>
               </ul>
-            </div>
-
-            <div
-              class="my-modal"
-              id="project-jam"
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby="project-jam-title"
-            >
-              <a class="my-modal__backdrop" href="#card-jam" aria-label="Close"></a>
-              <article class="my-modal__box">
-                <a class="my-modal__x" href="#card-jam" aria-label="Close">×</a>
-                <div class="my-modal__body">
-                  <p class="my-modal__meta">
-                    3 years on the team | 2 years as leader | Department of International and
-                    Comparative Education, National Chi Nan University
-                  </p>
-                  <h3 class="my-modal__title" id="project-jam-title">
-                    Jam for Love: Department Charity Jam Project
-                  </h3>
-                  <p class="my-modal__role">
-                    Project Lead | 3 years on the team・2 years as leader
-                  </p>
-                  <h4 class="my-modal__h">Motivation & Background</h4>
-                  <p class="my-modal__p">
-                    Jam for Love is a charity project run by students in my department. We do
-                    everything ourselves, from picking fruit and making jam to taking orders and
-                    shipping. All the money we raise goes to a social welfare foundation. I was on
-                    the team for three years and led the project for two of them. I coordinated five
-                    teams and created SOPs and handover documents.
-                  </p>
-                  <h4 class="my-modal__h">What I Did</h4>
-                  <ul class="my-modal__list">
-                    <li>
-                      Coordinated the work of five teams: production, orders, shipping, design and
-                      promotion, and finance
-                    </li>
-                    <li>Wrote down our processes and created SOPs and handover documents</li>
-                    <li>
-                      Handled an urgent problem: after pre-orders opened, we found that one product
-                      needed cold shipping. We solved it within 48 hours
-                    </li>
-                    <li>
-                      Led the team in reviewing our shipping process, which greatly improved
-                      shipping accuracy
-                    </li>
-                    <li>
-                      All money raised went to a social welfare foundation, and the finance team
-                      kept the donations transparent
-                    </li>
-                  </ul>
-                  <h4 class="my-modal__h">Reflection: 48 Hours with the Original Crumble Spread</h4>
-                  <p class="my-modal__p">
-                    The moment I remember most came after we made a test batch of Original Crumble
-                    Spread and sent out the pre-order form. Only then did we realize the product had
-                    to be shipped chilled. The team was a bit panicked. We quickly emailed every
-                    customer to ask if they would pay an extra NT$160 for cold shipping; if not, we
-                    helped them cancel the order. At the same time, we carefully marked the
-                    cold-shipping need for every confirmed order in our system. We sorted it all out
-                    within 48 hours.
-                  </p>
-                  <p class="my-modal__p">
-                    This taught me how to quickly sort out problems under pressure, share out the
-                    work and finish on time.
-                  </p>
-                  <p class="my-modal__p">
-                    Shipping was another area we reviewed again and again. At first, items were
-                    sometimes missing or badly packed. After the team looked back at what went
-                    wrong, shipping accuracy improved a lot. I learned to treat mistakes as
-                    information to learn from, not as failures.
-                  </p>
-                  <p class="my-modal__p">
-                    After three years on the team, what I cared about most was making sure the
-                    project would not fall apart when we handed it over. So in my two years as
-                    leader, I focused on writing down our processes and leaving clear SOPs. I didn't
-                    want the project to grow only because one group of students was especially
-                    passionate, and then go back to the start the next year. I hope this way of
-                    working can be passed down year after year.
-                  </p>
-                  <blockquote class="my-modal__quote">
-                    I hope the improved system can be handed down to the students who come after us.
-                  </blockquote>
-                  <h4 class="my-modal__h">What I Learned</h4>
-                  <ul class="my-modal__learn">
-                    <li>
-                      <b>Staying organized under pressure</b>The Original Crumble Spread problem
-                      taught me to define the problem, share out tasks and finish within 48 hours.
-                    </li>
-                    <li>
-                      <b>Treating mistakes as information</b>Shipping mistakes are not failures.
-                      They show us how to improve the process.
-                    </li>
-                    <li>
-                      <b>Building a system that lasts</b>SOPs and handover documents keep the
-                      project going when team members change.
-                    </li>
-                  </ul>
-                  <p class="my-modal__actions">
-                    <a class="my-home__cta my-home__cta--dark" href="#p-jam"
-                      ><span class="my-home__cta-text">Full experience & certificates</span
-                      ><span class="my-home__cta-arrow" aria-hidden="true">→</span></a
-                    ><a class="my-home__cta" href="#card-jam"
-                      ><span class="my-home__cta-text">Close</span
-                      ><span class="my-home__cta-arrow my-home__cta-arrow--x" aria-hidden="true"
-                        >×</span
-                      ></a
-                    >
-                  </p>
-                </div>
-              </article>
-            </div>
-            <div
-              class="my-modal"
-              id="project-malaysia"
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby="project-malaysia-title"
-            >
-              <a class="my-modal__backdrop" href="#card-malaysia" aria-label="Close"></a>
-              <article class="my-modal__box">
-                <a class="my-modal__x" href="#card-malaysia" aria-label="Close">×</a>
-                <div class="my-modal__body">
-                  <p class="my-modal__meta">
-                    2025/07/06 – 2025/07/11 | Chinese High School, Batu Pahat, Johor, Malaysia
-                  </p>
-                  <h3 class="my-modal__title" id="project-malaysia-title">
-                    USR STEAM Camp in Malaysia
-                  </h3>
-                  <p class="my-modal__role">Equipment team & lead teacher for MARC robots</p>
-                  <h4 class="my-modal__h">Motivation & Background</h4>
-                  <p class="my-modal__p">
-                    In summer 2025, I joined a University Social Responsibility (USR) project run by
-                    the College of Education at National Chi Nan University. I worked as a staff
-                    member for the "2025 Malaysia Overseas STEAM Volunteers" and served 50 hours.
-                  </p>
-                  <h4 class="my-modal__h">What I Did</h4>
-                  <ul class="my-modal__list">
-                    <li>Helped run classes on coding, solar energy and metal robots</li>
-                    <li>Co-taught the "MARC Robot Competition" class with a partner</li>
-                    <li>Taught a combined class of 49 students</li>
-                  </ul>
-                  <h4 class="my-modal__h">Reflection: 49 Students, One Hour, 15 Minutes Short</h4>
-                  <p class="my-modal__p">
-                    The "MARC Robot Competition" class had 49 students in one combined group, and we
-                    had only one hour. But it took more than 15 minutes just to bring everyone
-                    together from different classrooms.
-                  </p>
-                  <p class="my-modal__p">
-                    We started with an interactive activity to get everyone's attention back,
-                    explained the rules quickly and clearly, and then started the competition. But
-                    with so many students, some slowly lost focus. So in the last 10 minutes, we
-                    asked each of the four groups to send two teams to a final showdown, which got
-                    the whole room involved again.
-                  </p>
-                  <p class="my-modal__p">
-                    Plans really do change. This class showed me that teaching must adapt to what is
-                    happening in the room, not just follow the lesson plan step by step.
-                  </p>
-                  <blockquote class="my-modal__quote">
-                    Plans change. Good teaching adapts to what happens in the room.
-                  </blockquote>
-                  <h4 class="my-modal__h">What I Learned</h4>
-                  <ul class="my-modal__learn">
-                    <li>
-                      <b>Use interaction to win back attention</b>When time is short, get students'
-                      attention first, then explain the key points.
-                    </li>
-                    <li>
-                      <b>Watch and adapt</b>When students lose focus, change the activity instead of
-                      sticking to the script.
-                    </li>
-                    <li>
-                      <b>End strong</b>A final team showdown brought the whole class back into the
-                      activity.
-                    </li>
-                  </ul>
-                  <p class="my-modal__actions">
-                    <a class="my-home__cta my-home__cta--dark" href="#p-malaysia"
-                      ><span class="my-home__cta-text">Full experience & certificates</span
-                      ><span class="my-home__cta-arrow" aria-hidden="true">→</span></a
-                    ><a class="my-home__cta" href="#card-malaysia"
-                      ><span class="my-home__cta-text">Close</span
-                      ><span class="my-home__cta-arrow my-home__cta-arrow--x" aria-hidden="true"
-                        >×</span
-                      ></a
-                    >
-                  </p>
-                </div>
-              </article>
-            </div>
-            <div
-              class="my-modal"
-              id="project-social-designer"
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby="project-social-designer-title"
-            >
-              <a class="my-modal__backdrop" href="#card-social-designer" aria-label="Close"></a>
-              <article class="my-modal__box">
-                <a class="my-modal__x" href="#card-social-designer" aria-label="Close">×</a>
-                <div class="my-modal__body">
-                  <p class="my-modal__meta">
-                    2025 (semi-final certificate dated 2025/07/26) | Organized by the New Taipei
-                    City Youth Affairs Bureau | College division, education topic
-                  </p>
-                  <h3 class="my-modal__title" id="project-social-designer-title">
-                    2025 Social Designer Youth Challenge (Semi-finalist)
-                  </h3>
-                  <p class="my-modal__role">Team leader</p>
-                  <h4 class="my-modal__h">Motivation & Background</h4>
-                  <p class="my-modal__p">
-                    In 2025, I entered the Social Designer Youth Challenge, a sustainable social
-                    design competition run by the New Taipei City Youth Affairs Bureau. I offered to
-                    be team leader and formed a cross-disciplinary team with three graduate students
-                    in Information Management. We completed a proposal on an education topic and
-                    reached the semi-finals.
-                  </p>
-                  <h4 class="my-modal__h">What I Did</h4>
-                  <ul class="my-modal__list">
-                    <li>Volunteered as team leader and coordinated a cross-disciplinary team</li>
-                    <li>
-                      Led the design of an interactive, co-creative board game that helps teenagers
-                      build self-awareness and resilience
-                    </li>
-                    <li>Turned local culture into meaningful learning materials</li>
-                    <li>
-                      Designed the game so counsellors can also use it as a structured support tool
-                    </li>
-                  </ul>
-                  <h4 class="my-modal__h">Reflection: Make the Shared Goal Clear First</h4>
-                  <p class="my-modal__p">
-                    My teammates all had a background in information management, so their skills
-                    were very different from mine.
-                  </p>
-                  <p class="my-modal__p">
-                    I learned that when you lead people with different skills, you first need to
-                    make the shared goal clear. Then each person can use their strengths in their
-                    own role.
-                  </p>
-                  <p class="my-modal__p">
-                    Our proposal combined learning design with play. Instead of telling teenagers
-                    what to do, the game lets them notice their own thoughts and feelings as they
-                    play together, and slowly build resilience.
-                  </p>
-                  <blockquote class="my-modal__quote">
-                    Make the shared goal clear first, then let everyone use their strengths in their
-                    own role.
-                  </blockquote>
-                  <h4 class="my-modal__h">What I Learned</h4>
-                  <ul class="my-modal__learn">
-                    <li>
-                      <b>Goal first</b>What a cross-disciplinary team needs most is a shared goal
-                      that everyone can explain.
-                    </li>
-                    <li>
-                      <b>Let everyone use their strengths</b>A leader's job is to give everyone the
-                      right role, not to do everything alone.
-                    </li>
-                    <li>
-                      <b>Learning can be play</b>A co-created board game makes reflection feel
-                      natural and easier to keep up.
-                    </li>
-                  </ul>
-                  <p class="my-modal__actions">
-                    <a class="my-home__cta my-home__cta--dark" href="#p-social-designer"
-                      ><span class="my-home__cta-text">Full experience & certificates</span
-                      ><span class="my-home__cta-arrow" aria-hidden="true">→</span></a
-                    ><a class="my-home__cta" href="#card-social-designer"
-                      ><span class="my-home__cta-text">Close</span
-                      ><span class="my-home__cta-arrow my-home__cta-arrow--x" aria-hidden="true"
-                        >×</span
-                      ></a
-                    >
-                  </p>
-                </div>
-              </article>
-            </div>
-            <div
-              class="my-modal"
-              id="project-sdgs"
-              role="dialog"
-              aria-modal="true"
-              aria-labelledby="project-sdgs-title"
-            >
-              <a class="my-modal__backdrop" href="#card-sdgs" aria-label="Close"></a>
-              <article class="my-modal__box">
-                <a class="my-modal__x" href="#card-sdgs" aria-label="Close">×</a>
-                <div class="my-modal__body">
-                  <p class="my-modal__meta">
-                    2023/05/17 (date of award) | Providence University 2023 SDGs English
-                    Presentation Contest for First-Year Students
-                  </p>
-                  <h3 class="my-modal__title" id="project-sdgs-title">
-                    SDGs English Presentation Contest
-                  </h3>
-                  <p class="my-modal__role">2nd place, university-wide</p>
-                  <h4 class="my-modal__h">Motivation & Background</h4>
-                  <p class="my-modal__p">
-                    In my first year at Providence University, in the Bachelor's Program in Global
-                    Foreign Language Education, a classmate and I entered the university-wide SDGs
-                    English presentation contest for first-year students. Our topic was SDG 16,
-                    "Peace, Justice and Strong Institutions", and we won 2nd place.
-                  </p>
-                  <h4 class="my-modal__h">What I Did</h4>
-                  <ul class="my-modal__list">
-                    <li>
-                      Compared Taiwan's new Citizen Judge System with similar systems in other
-                      countries
-                    </li>
-                    <li>Analysed the main challenges to public acceptance</li>
-                    <li>Led a new idea: using a virtual YouTuber (VTuber) to promote the system</li>
-                    <li>Gave the whole presentation in English</li>
-                  </ul>
-                  <h4 class="my-modal__h">Reflection: Making the Law Easy to Understand</h4>
-                  <p class="my-modal__p">
-                    Taiwan had just started its Citizen Judge System. The legal ideas behind it are
-                    complex and hard for most people to understand, and getting the public to accept
-                    it was a big challenge.
-                  </p>
-                  <p class="my-modal__p">
-                    We first compared Taiwan's system with those of other countries to find the main
-                    challenges to public acceptance. To close the gap between legal experts and the
-                    public, I suggested using a VTuber to promote it, so that young people could
-                    learn about it in a format they already know.
-                  </p>
-                  <p class="my-modal__p">
-                    This contest gave me practice explaining a complex topic in English in a way the
-                    audience could understand.
-                  </p>
-                  <blockquote class="my-modal__quote">
-                    Practise explaining complex topics in English so that the audience understands.
-                  </blockquote>
-                  <h4 class="my-modal__h">What I Learned</h4>
-                  <ul class="my-modal__learn">
-                    <li>
-                      <b>Find the gap first</b>Before you promote an idea, find out why people lack
-                      information. Many people did not really know what the Citizen Judge System
-                      was.
-                    </li>
-                    <li>
-                      <b>Use a format people know</b>A VTuber makes a serious system feel friendly.
-                    </li>
-                    <li>
-                      <b>Speaking in English</b>The contest helped me practise explaining complex
-                      issues clearly in English.
-                    </li>
-                  </ul>
-                  <p class="my-modal__actions">
-                    <a class="my-home__cta my-home__cta--dark" href="#p-sdgs"
-                      ><span class="my-home__cta-text">Full experience & certificates</span
-                      ><span class="my-home__cta-arrow" aria-hidden="true">→</span></a
-                    ><a class="my-home__cta" href="#card-sdgs"
-                      ><span class="my-home__cta-text">Close</span
-                      ><span class="my-home__cta-arrow my-home__cta-arrow--x" aria-hidden="true"
-                        >×</span
-                      ></a
-                    >
-                  </p>
-                </div>
-              </article>
             </div>
           </section>
           <section class="my-about__contact" id="contact" aria-labelledby="ma-contact">
@@ -8025,10 +6927,6 @@ document.addEventListener("click", function (e) {
   else if (dir < 0 && t.scrollLeft <= 4)
     t.scrollTo({ left: max, behavior: "smooth" }); /* 第一張 → 跳到最後一張 */
   else t.scrollBy({ left: dir * (li.offsetWidth + 24), behavior: "smooth" });
-});
-document.addEventListener("keydown", function (e) {
-  if (e.key === "Escape" && /^#project-/.test(location.hash))
-    location.hash = "#card-" + location.hash.slice(9);
 });
 
 // 切換語言時，停留在同一個區塊
